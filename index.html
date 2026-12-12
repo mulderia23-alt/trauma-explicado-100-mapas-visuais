@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Trauma Explicado — 100 mapas visuais em português para psicólogos e terapeutas que atendem trauma. R$ 27, Pix e cartão, garantia de 15 dias.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231b6fb5'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='white' font-family='Georgia'%3ET%3C/text%3E%3C/svg%3E">
+<title>Trauma Explicado — 100 Mapas Visuais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6f6; --ink:#101c2c; --muted:#5b6b7a; --teal:#0e7fa8; --teal-dark:#0a6485;
+  --blue:#1b6fb5; --blue-deep:#14558f; --gold:#d99a16; --gold-soft:#f3c94f;
+  --orange:#d9531e; --beige:#fdf6dd; --beige-border:#e3c96a; --peach:#fdf0e2;
+  --card:#ffffff; --line:#e2eaec; --green:#1f9d55; --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;line-height:1.18;color:var(--ink)}
+img,svg{max-width:100%}
+a{color:var(--teal)}
+.wrap{max-width:780px;margin:0 auto;padding:0 18px}
+section{padding:34px 0 8px}
+.center{text-align:center}
+.kicker{letter-spacing:.22em;font-size:12px;font-weight:800;color:var(--teal);text-transform:uppercase;text-align:center}
+h2.title{font-size:clamp(27px,5.4vw,38px);font-weight:700;text-align:center;margin:8px auto 18px;max-width:640px}
+.lead{color:var(--muted);text-align:center;max-width:600px;margin:0 auto}
+
+/* top bar + hero */
+.topbar{background:var(--orange);color:#fff;text-align:center;font-weight:800;letter-spacing:.14em;font-size:13px;padding:11px 14px;text-transform:uppercase}
+.hero{padding:38px 0 6px;text-align:center}
+.selo{display:inline-block;border:1.5px solid var(--teal);color:var(--teal-dark);background:#e8f4f8;font-weight:800;letter-spacing:.16em;font-size:12px;padding:7px 16px;border-radius:999px;text-transform:uppercase}
+.hero h1{font-size:clamp(33px,7.2vw,54px);font-weight:700;max-width:720px;margin:20px auto 0}
+.hero h1 .hl{color:var(--teal)}
+.hero .sub{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(17px,3.6vw,21px);color:#33465c;max-width:620px;margin:20px auto 0;line-height:1.45}
+.hero .sub b{color:var(--gold);font-style:normal}
+
+/* hero mockup: fan of maps + blue book */
+.mockup{position:relative;height:430px;max-width:560px;margin:26px auto 4px}
+.fan{position:absolute;top:26px;width:168px;height:238px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 14px 30px rgba(16,28,44,.14);padding:14px 12px;text-align:left;overflow:hidden}
+.fan .tag{display:inline-block;background:var(--orange);color:#fff;font-size:7.5px;white-space:nowrap;font-weight:800;letter-spacing:.08em;padding:2px 7px;border-radius:999px}
+.fan h4{font-family:"Playfair Display",Georgia,serif;font-size:15px;line-height:1.2;margin:8px 0 6px;text-transform:uppercase}
+.fan .lines i{display:block;height:5px;border-radius:3px;background:#dbe6ea;margin:6px 0}
+.fan .lines i:nth-child(2n){background:#f0e3b8}
+.fan .lines i:nth-child(3n){width:72%}
+.fan .box{border:1px solid #cfdde2;border-radius:6px;padding:7px;margin-top:9px;font-size:9.5px;color:var(--muted);line-height:1.35}
+.fan .leaf{position:absolute;font-size:20px;line-height:1}
+.f1{left:2%;transform:rotate(-13deg)} .f2{left:19%;top:2px;transform:rotate(-6deg)}
+.f3{right:19%;top:2px;transform:rotate(6deg)} .f4{right:2%;transform:rotate(13deg)}
+.book{position:absolute;left:50%;top:88px;transform:translateX(-50%);width:196px;height:282px;background:linear-gradient(150deg,#2a86c9,#1b6fb5 45%,#14558f);border-radius:4px 10px 10px 4px;box-shadow:-8px 18px 34px rgba(16,28,44,.28),inset 6px 0 10px rgba(0,0,0,.22);color:#fff;padding:24px 18px 16px 26px;text-align:center;z-index:3}
+.book:before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:rgba(255,255,255,.35)}
+.book .bt{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:23px;letter-spacing:.03em;white-space:nowrap;line-height:1.12;text-transform:uppercase}
+.book .bs{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#cfe7f5;margin-top:7px;line-height:1.5}
+.book .frame{border:2px solid #fff;border-radius:3px;margin:16px auto 0;width:104px;height:128px;background:linear-gradient(180deg,#123f66,#1b6fb5);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.book .frame .stars{position:absolute;inset:6px;color:var(--gold-soft);font-size:13px;letter-spacing:14px;line-height:2}
+.price-seal{position:absolute;right:4%;bottom:8px;z-index:4;width:104px;height:104px;border-radius:50%;background:var(--gold-soft);border:3px dashed #b57f0e;color:#5c3f00;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);box-shadow:0 12px 24px rgba(16,28,44,.2);text-align:center}
+.price-seal small{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.price-seal strong{font-family:"Playfair Display",Georgia,serif;font-size:30px;line-height:1}
+.price-seal span{font-size:10px;font-weight:700}
+
+/* beige checklist */
+.checkbox-card{background:var(--beige);border:1.5px dashed var(--beige-border);border-radius:var(--radius);padding:26px 26px 20px;margin:18px auto 0;max-width:720px}
+.checkbox-card h3{font-family:"Source Sans 3",sans-serif;font-size:19px;font-weight:800;text-align:center;margin-bottom:16px}
+.check{list-style:none}
+.check li{display:flex;gap:12px;padding:8px 0;align-items:flex-start}
+.check .tick{flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#d7edf5;color:var(--teal-dark);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;margin-top:1px}
+.cta{display:block;width:100%;max-width:720px;margin:22px auto 0;background:var(--green);color:#fff;text-decoration:none;text-align:center;font-weight:800;letter-spacing:.06em;font-size:19px;padding:19px 18px;border-radius:12px;box-shadow:0 12px 24px rgba(31,157,85,.3);min-height:60px}
+.cta:hover{background:#178a48}
+.cta-sub{text-align:center;color:var(--muted);font-size:14.5px;margin-top:11px}
+.cta-sub b{color:var(--ink)}
+
+/* carousel of sample maps */
+.carousel{position:relative;max-width:720px;margin:6px auto 0}
+.viewport{overflow:hidden;border-radius:10px}
+.track{display:flex;transition:transform .45s ease}
+.slide{flex:0 0 50%;padding:0 7px}
+.map-page{background:#fff;border:1px solid var(--line);border-radius:8px;aspect-ratio:3/4.05;padding:18px 16px;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(16,28,44,.08);display:flex;flex-direction:column}
+.map-page .mtag{align-self:center;background:var(--orange);color:#fff;font-size:9px;font-weight:800;letter-spacing:.12em;padding:3px 10px;border-radius:999px;text-transform:uppercase}
+.map-page h3{font-size:clamp(17px,3.4vw,22px);font-weight:800;text-transform:uppercase;text-align:center;margin:10px 0 3px;line-height:1.2}
+.map-page .msub{text-align:center;color:var(--orange);font-size:12px;font-weight:700;margin-bottom:12px}
+.map-page .foot{margin-top:auto;border:1px solid #e8d9a8;background:#fffaf0;border-radius:7px;padding:9px 11px;font-size:12px;text-align:center;color:#5c4a12}
+.map-page .foot b{display:block;letter-spacing:.08em;font-size:10.5px;color:var(--orange);text-transform:uppercase}
+.leaves{position:absolute;font-size:22px;line-height:1;pointer-events:none}
+.band{border-radius:8px;padding:10px 12px;margin:7px 0;color:#fff}
+.band b{display:block;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase}
+.band span{font-size:12.5px;opacity:.95}
+.band.hyper{background:#e0703a}.band.window{background:var(--teal)}.band.hypo{background:#3d5a80}
+.ladder{display:flex;flex-direction:column;gap:7px}
+.step{border-radius:8px;padding:10px 12px;color:#fff;width:100%}
+.step b{display:block;font-size:13.5px;text-transform:uppercase;letter-spacing:.04em}
+.step span{font-size:12.5px}
+.step.s1{background:var(--teal)} .step.s2{background:#e0a33a;margin-left:8%;width:92%} .step.s3{background:#3d5a80;margin-left:16%;width:84%}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0}
+.chip{background:#eef4f6;border:1px solid #d4e2e8;color:#33465c;font-size:12px;font-weight:700;border-radius:999px;padding:5px 11px}
+.cycle{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.node{border:1.5px solid #cfdde2;border-radius:9px;padding:10px;text-align:center;background:#fbfdfe}
+.node .ic{font-size:20px}
+.node b{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;margin-top:3px}
+.node span{font-size:11.5px;color:var(--muted)}
+.car-btns{display:flex;gap:14px;justify-content:center;margin-top:18px}
+.car-btns button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;color:var(--ink);cursor:pointer;box-shadow:0 6px 16px rgba(16,28,44,.08)}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:12px}
+.dots i{width:9px;height:9px;border-radius:50%;background:#c9d6dc}
+.dots i.on{background:var(--teal)}
+
+/* important box */
+.important{background:var(--peach);border:1px solid #f3d9bd;border-left:5px solid var(--orange);border-radius:12px;padding:24px 26px;max-width:720px;margin:34px auto 0}
+.important h3{font-family:"Source Sans 3",sans-serif;color:var(--orange);letter-spacing:.12em;font-size:15px;font-weight:800;margin-bottom:10px}
+.important p{color:#43566a;margin-bottom:10px}
+.important p:last-child{margin-bottom:0}
+
+/* four thumbs */
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:430px;margin:8px auto 0}
+.thumb{background:#fff;border:1px solid var(--line);border-radius:7px;padding:14px 12px;aspect-ratio:3/3.9;box-shadow:0 8px 18px rgba(16,28,44,.07);position:relative;overflow:hidden}
+.thumb h4{font-family:"Playfair Display",Georgia,serif;font-size:14.5px;text-transform:uppercase;text-align:center;line-height:1.25;margin:6px 0 9px}
+.thumb .mtag{display:block;text-align:center;background:var(--orange);color:#fff;font-size:8px;font-weight:800;letter-spacing:.1em;padding:2px 8px;border-radius:999px;width:max-content;margin:0 auto}
+.thumb .lines i{display:block;height:5px;border-radius:3px;background:#dbe6ea;margin:6px 0}
+.thumb .lines i:nth-child(2n){background:#f0e3b8}.thumb .lines i:nth-child(3n){width:68%}
+.thumb .gridcheck{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px}
+.thumb .gridcheck i{aspect-ratio:1;border:1.5px solid #b9cdd6;border-radius:3px;background:#fff}
+.thumb .gridcheck i.done{background:var(--teal);border-color:var(--teal)}
+
+/* modules */
+.pill-count{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 20px;width:max-content;max-width:100%;margin:0 auto 26px;color:var(--muted);font-size:14.5px;box-shadow:0 6px 16px rgba(16,28,44,.05)}
+.pill-count strong{font-family:"Playfair Display",Georgia,serif;font-size:22px;color:var(--teal)}
+.modules{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.module{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 16px;box-shadow:0 8px 20px rgba(16,28,44,.05);display:flex;flex-direction:column}
+.module .mtag{display:block;text-align:center;font-size:11px;font-weight:800;letter-spacing:.14em;padding:6px 10px;border-radius:999px;text-transform:uppercase}
+.module:nth-child(odd) .mtag{background:#d9edf5;color:var(--teal-dark)}
+.module:nth-child(even) .mtag{background:#fbeec0;color:#8a6408}
+.module h3{font-size:21px;font-weight:700;text-align:center;margin:15px 0 9px}
+.module p{color:var(--muted);text-align:center;font-size:15.5px;flex:1}
+.module details{margin-top:16px}
+.module summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--teal);font-weight:700;font-size:15px;min-height:44px;padding:6px 0}
+.module summary::-webkit-details-marker{display:none}
+.module summary .plus{flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#e3f0f5;display:flex;align-items:center;justify-content:center;font-size:18px;transition:transform .25s}
+.module details[open ] summary .plus{transform:rotate(45deg)}
+.module ol{margin:8px 0 6px 22px;color:#3c4f63;font-size:15px}
+.module ol li{padding:4.5px 0;border-bottom:1px dashed #e7eef0}
+.module ol li:last-child{border-bottom:0}
+
+/* testimonials reserved */
+.reserved{max-width:640px;margin:6px auto 0;border:2px dashed #c3d3db;border-radius:var(--radius);background:#fbfdfe;padding:38px 26px;text-align:center;color:var(--muted)}
+.reserved .stars{color:var(--gold);letter-spacing:6px;font-size:20px}
+.reserved p{margin-top:10px}
+
+/* bonuses */
+.bonuses{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;margin-top:30px}
+.bonus{position:relative;background:var(--beige);border:1.5px dashed var(--beige-border);border-radius:var(--radius);padding:34px 22px 24px}
+.bonus .btag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--gold-soft);color:#5c3f00;font-weight:800;font-size:12.5px;letter-spacing:.1em;padding:6px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 14px rgba(16,28,44,.12)}
+.bonus .bgrid{display:grid;grid-template-columns:118px 1fr;gap:18px;align-items:start}
+.bmock{aspect-ratio:1/1;position:relative}
+.bmock .page{position:absolute;inset:8% 4% 4% 12%;background:#fff;border:1px solid var(--line);border-radius:5px;box-shadow:0 10px 20px rgba(16,28,44,.14);transform:rotate(7deg);padding:10px}
+.bmock .cover{position:absolute;inset:0 10% 8% 0;border-radius:4px 8px 8px 4px;color:#fff;padding:14px 11px 10px 16px;box-shadow:-5px 12px 22px rgba(16,28,44,.22),inset 5px 0 8px rgba(0,0,0,.2);display:flex;flex-direction:column}
+.bmock .cover:before{content:"";position:absolute;left:7px;top:0;bottom:0;width:1.5px;background:rgba(255,255,255,.4)}
+.bmock .cover b{font-family:"Playfair Display",Georgia,serif;font-size:12.5px;overflow-wrap:normal;line-height:1.25;text-transform:uppercase}
+.bmock .cover span{font-size:9px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-top:5px}
+.bmock .cover .bic{margin-top:auto;font-size:24px}
+.bmock .page i{display:block;height:5px;border-radius:3px;background:#dbe6ea;margin:6px 0}
+.bmock .page i:nth-child(2n){background:#f0e3b8}
+.c-blue{background:linear-gradient(150deg,#2a86c9,#14558f)} .c-teal{background:linear-gradient(150deg,#1295b8,#0a6485)}
+.c-orange{background:linear-gradient(150deg,#e0703a,#c24a17)} .c-navy{background:linear-gradient(150deg,#3d5a80,#243b58)}
+.c-gold{background:linear-gradient(150deg,#e3ac2c,#b57f0e)}
+.bonus h3{font-size:20px;font-weight:700;margin-bottom:8px}
+.bonus p{color:#5b6b7a;font-size:15.5px}
+.bonus .val{margin-top:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bonus .val s{color:#8a97a3;font-size:15px}
+.bonus .free{background:var(--green);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.06em;padding:5px 11px;border-radius:5px;text-transform:uppercase}
+
+/* license */
+.license{background:linear-gradient(135deg,#0e7fa8,#14558f);color:#fff;border-radius:var(--radius);padding:32px 28px;max-width:720px;margin:36px auto 0;text-align:center;box-shadow:0 16px 32px rgba(20,85,143,.28)}
+.license .bolt{font-size:30px}
+.license h2{color:#fff;font-size:clamp(24px,5vw,32px);text-transform:uppercase;letter-spacing:.04em;margin:8px 0 12px}
+.license p{color:#d9eef7;max-width:560px;margin:0 auto}
+.license ul{list-style:none;display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:18px}
+.license li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 15px;font-weight:700;font-size:14.5px}
+
+/* offer */
+.offer{background:#fff;border:2px solid var(--teal);border-radius:18px;max-width:680px;margin:10px auto 0;padding:34px 28px 30px;text-align:center;box-shadow:0 20px 40px rgba(14,127,168,.16)}
+.offer h2{font-size:clamp(26px,5.6vw,36px);font-weight:800;text-transform:uppercase}
+.offer .pack{position:relative;height:230px;max-width:400px;margin:22px auto 6px}
+.offer .pack .book{top:6px;width:150px;height:216px;padding:18px 12px 12px 20px}
+.offer .pack .book .bt{font-size:17px}
+.offer .pack .book .frame{width:78px;height:94px;margin-top:11px}
+.offer .pack .fan{width:118px;height:168px;top:34px;padding:10px}
+.offer .pack .fan h4{font-size:11px}
+.offer .pack .f1{left:0}.offer .pack .f4{right:0}
+.offer .from{color:var(--muted);font-size:17px;margin-top:14px}
+.offer .from s{font-weight:700}
+.offer .price{font-family:"Playfair Display",Georgia,serif;font-size:64px;font-weight:800;color:var(--teal-dark);line-height:1.05}
+.offer .price small{font-size:26px}
+.offer .off{display:inline-block;background:#e8f6ee;color:var(--green);font-weight:800;border-radius:999px;padding:5px 14px;font-size:14px;margin-top:8px}
+.offer .includes{list-style:none;text-align:left;max-width:460px;margin:22px auto 0}
+.offer .includes li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed #e7eef0}
+.offer .includes li:last-child{border-bottom:0}
+.offer .includes .tick{color:var(--green);font-weight:900}
+.pay{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:20px}
+.pay span{border:1px solid var(--line);background:#f7fafb;border-radius:8px;padding:8px 14px;font-weight:700;font-size:14.5px;color:#33465c}
+.offer .cta{margin-top:22px}
+
+/* guarantee + steps */
+.guarantee{max-width:680px;margin:36px auto 0;text-align:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;box-shadow:0 10px 24px rgba(16,28,44,.06)}
+.seal{width:128px;height:128px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f7d774,#d99a16);border:3px dashed #fff;outline:3px solid var(--gold);color:#4d3400;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 14px 28px rgba(217,154,22,.35)}
+.seal strong{font-family:"Playfair Display",Georgia,serif;font-size:34px;line-height:1}
+.seal span{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:0 14px}
+.guarantee .zero{letter-spacing:.2em;font-size:12px;font-weight:800;color:var(--teal);text-transform:uppercase;margin-top:20px}
+.guarantee h2{font-size:clamp(25px,5.4vw,34px);margin:8px 0 12px}
+.guarantee p{color:var(--muted);max-width:560px;margin:0 auto}
+.steps{list-style:none;max-width:640px;margin:8px auto 0;counter-reset:step}
+.steps li{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:12px}
+.steps .num{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:var(--teal);color:#fff;font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;font-size:17px}
+.steps span{color:var(--muted);font-size:15.5px}
+
+/* faq */
+.faq{max-width:680px;margin:6px auto 0}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:19px 22px;font-weight:800;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#e3f0f5;color:var(--teal-dark);display:flex;align-items:center;justify-content:center;font-size:18px;transition:transform .25s}
+.faq details[open ] summary .plus{transform:rotate(45deg)}
+.faq .ans{padding:0 22px 20px;color:var(--muted)}
+footer{margin-top:52px;border-top:1px solid var(--line);padding:30px 18px 44px;text-align:center;color:#8494a2;font-size:13.5px}
+footer .serif{font-size:18px;color:#43566a;font-weight:700}
+footer p{max-width:620px;margin:9px auto 0}
+
+@media (max-width:640px){
+  .modules,.bonuses{grid-template-columns:1fr}
+  .slide{flex-basis:100%}
+  .mockup{height:372px}
+  .fan{width:128px;height:186px;padding:11px 9px}
+  .fan h4{font-size:12px}.fan .box{display:none}
+  .f1{left:0}.f2{left:15%}.f3{right:15%}.f4{right:0}
+  .book{width:164px;height:238px;top:78px;padding:20px 14px 14px 22px}
+  .book .bt{font-size:19px}.book .frame{width:86px;height:104px}
+  .price-seal{width:88px;height:88px;right:0;bottom:2px}
+  .price-seal strong{font-size:25px}
+  .bonus .bgrid{grid-template-columns:104px 1fr;gap:14px}
+  .checkbox-card{padding:24px 20px 16px}
+  .offer,.guarantee{padding:30px 20px 26px}
+  .offer .price{font-size:54px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Para psicólogos e terapeutas que atendem trauma</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="selo">Para psicólogos e terapeutas</span>
+    <h1>Aprenda toda a neurociência do trauma em <span class="hl">100 mapas visuais</span>, sem precisar atravessar 1.500 páginas.</h1>
+    <p class="sub">Para psicólogos e terapeutas que atendem trauma: baseado no trabalho de <b>Van der Kolk, Levine e Porges</b> — em português, em mapas simples, para mostrar na sessão e o cliente levar para casa.</p>
+
+    <div class="mockup" role="img" aria-label="Livro azul Trauma Explicado cercado por mapas visuais ilustrados em leque">
+      <div class="fan f1"><span class="tag">Módulo 03 · Mapa 28</span><h4>Janela de tolerância</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Hiperativação, presença e desligamento numa imagem só.</div><span class="leaf" style="right:8px;bottom:6px">🍂</span></div>
+      <div class="fan f2"><span class="tag">Módulo 02 · Mapa 17</span><h4>A escada polivagal</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Segurança, luta/fuga e colapso: onde seu cliente está agora?</div><span class="leaf" style="right:8px;bottom:6px">🌿</span></div>
+      <div class="fan f3"><span class="tag">Módulo 06 · Mapa 68</span><h4>Anatomia de um gatilho</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Do estímulo à reação, passo a passo, sem jargão.</div><span class="leaf" style="left:8px;bottom:6px">🍃</span></div>
+      <div class="fan f4"><span class="tag">Módulo 08 · Mapa 99</span><h4>Práticas da semana</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Pequenos gestos de regulação entre uma sessão e outra.</div><span class="leaf" style="left:8px;bottom:6px">🌾</span></div>
+      <div class="book">
+        <div class="bt">Trauma<br>Explicado</div>
+        <div class="bs">100 mapas visuais<br>Trauma e sistema nervoso</div>
+        <div class="frame">
+          <span class="stars">✦ ✦ ✦ ✦ ✦ ✦</span>
+          <svg width="52" height="104" viewBox="0 0 52 104" aria-hidden="true"><circle cx="26" cy="13" r="9" fill="#f3c94f"/><path d="M26 24c-7 0-11 5-11 13l3 22-4 38h8l4-32 4 32h8l-4-38 3-22c0-8-4-13-11-13z" fill="#0d2c47"/><path d="M15 38l-8 18M37 38l8 18" stroke="#0d2c47" stroke-width="6" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+      <div class="price-seal"><small>Hoje por</small><strong>R$ 27</strong><span>Pix e cartão</span></div>
+    </div>
+
+    <div class="checkbox-card">
+      <h3>Veja o que este material faz na sua prática:</h3>
+      <ul class="check">
+        <li><span class="tick">✓</span><p><b>Ouvir o cliente dizer “agora fez sentido”</b> na própria sessão em que você mostra o mapa.</p></li>
+        <li><span class="tick">✓</span><p><b>Nunca mais travar</b> quando o cliente dissocia, congela ou desaba bem na sua frente.</p></li>
+        <li><span class="tick">✓</span><p><b>Virar a referência em trauma</b> com a neurociência de Van der Kolk, Levine e Porges sempre à mão.</p></li>
+        <li><span class="tick">✓</span><p><b>Clientes que entendem o próprio corpo</b> se engajam mais e permanecem no processo com você.</p></li>
+        <li><span class="tick">✓</span><p><b>Tão bonito</b> que dá vontade de mandar cada cliente para casa com um mapa.</p></li>
+      </ul>
+    </div>
+
+    <a class="cta" href="#oferta">QUERO OS 100 MAPAS</a>
+    <p class="cta-sub">De <s>R$ 97</s> por <b>R$ 27</b> · Pix e cartão · pagamento único · garantia de 15 dias</p>
+  </div>
+</header>
+
+<main>
+<section id="dentro">
+  <div class="wrap">
+    <h2 class="title">Veja o que tem dentro:</h2>
+    <div class="carousel">
+      <div class="viewport">
+        <div class="track" id="track">
+          <div class="slide"><article class="map-page">
+            <span class="leaves" style="left:8px;top:8px">🍂</span><span class="leaves" style="right:8px;top:8px">🌿</span>
+            <span class="mtag">Módulo 03 · Mapa 28</span>
+            <h3>Janela de tolerância</h3><p class="msub">Onde o sistema nervoso consegue pensar e sentir</p>
+            <div class="band hyper"><b>▲ Hiperativação</b><span>Ansiedade, irritação, coração acelerado, vontade de fugir ou brigar</span></div>
+            <div class="band window"><b>● Dentro da janela</b><span>Presença, curiosidade, respiração solta, dá para elaborar</span></div>
+            <div class="band hypo"><b>▼ Hipoativação</b><span>Apatia, dormência, vazio, desligamento, “não sinto nada”</span></div>
+            <div class="foot"><b>Mensagem central</b>Regular primeiro, processar depois: fora da janela, ninguém aprende.</div>
+          </article></div>
+          <div class="slide"><article class="map-page">
+            <span class="leaves" style="left:8px;top:8px">🌾</span><span class="leaves" style="right:8px;top:8px">🍃</span>
+            <span class="mtag">Módulo 02 · Mapa 17</span>
+            <h3>Teoria polivagal</h3><p class="msub">Três estados, uma escada — Porges</p>
+            <div class="ladder">
+              <div class="step s1"><b>1 · Vagal ventral</b><span>Segurança e conexão: rosto vivo, voz com melodia, contato</span></div>
+              <div class="step s2"><b>2 · Simpático</b><span>Luta e fuga: mobilização, tensão, urgência no corpo</span></div>
+              <div class="step s3"><b>3 · Vagal dorsal</b><span>Colapso: desligamento, imobilidade, energia no mínimo</span></div>
+            </div>
+            <div class="foot"><b>Na sessão, pergunte</b>“Em qual degrau você sente que está agora?”</div>
+          </article></div>
+          <div class="slide"><article class="map-page">
+            <span class="leaves" style="left:8px;top:8px">🍃</span><span class="leaves" style="right:8px;top:8px">🍂</span>
+            <span class="mtag">Módulo 02 · Mapa 20</span>
+            <h3>Resposta de congelamento</h3><p class="msub">Imobilidade com o alarme ligado por dentro</p>
+            <div class="center" style="font-size:44px;line-height:1.1">🧍‍♀️⏸️</div>
+            <div class="chips"><span class="chip">Corpo travado</span><span class="chip">Mente acelerada</span><span class="chip">Voz que some</span><span class="chip">Olhar fixo</span><span class="chip">Respiração presa</span><span class="chip">“Eu sabia, mas não consegui”</span></div>
+            <div class="foot"><b>Mensagem central</b>Não é fraqueza nem escolha: é o corpo freando para sobreviver.</div>
+          </article></div>
+          <div class="slide"><article class="map-page">
+            <span class="leaves" style="left:8px;top:8px">🌿</span><span class="leaves" style="right:8px;top:8px">🌾</span>
+            <span class="mtag">Módulo 06 · Mapa 68</span>
+            <h3>Anatomia de um gatilho</h3><p class="msub">Do estímulo à reação em segundos</p>
+            <div class="cycle">
+              <div class="node"><span class="ic">👂</span><b>1 · Estímulo</b><span>Um tom de voz, um cheiro, um olhar</span></div>
+              <div class="node"><span class="ic">🚨</span><b>2 · Alarme</b><span>O corpo reconhece perigo antigo</span></div>
+              <div class="node"><span class="ic">🌊</span><b>3 · Reação</b><span>Explosão, fuga, congelamento</span></div>
+              <div class="node"><span class="ic">🫂</span><b>4 · Depois</b><span>Vergonha, cansaço, isolamento</span></div>
+            </div>
+            <div class="foot"><b>Na sessão, pergunte</b>“O que o seu corpo ouviu antes de você perceber?”</div>
+          </article></div>
+        </div>
+      </div>
+      <div class="car-btns">
+        <button type="button" id="prev" aria-label="Mapas anteriores">‹</button>
+        <button type="button" id="next" aria-label="Próximos mapas">›</button>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </div>
+
+    <div class="important">
+      <h3>⚠ IMPORTANTE</h3>
+      <p>Este material é flexível: serve para o seu trabalho clínico e também para o seu próprio estudo e crescimento pessoal.</p>
+      <p>Se você é <b>psicólogo(a) com CRP, terapeuta ou profissional de saúde mental</b>, estes mapas viram a <b>ponte entre a neurobiologia e a forma como o cliente fala</b>. Funcionam inclusive com quem não sabe nomear o que sente, “desliga” no meio da sessão ou repete “não sei por que meu corpo faz isso”.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="title">Cada uma das 100 páginas foi desenhada para ser bonita e fazer sentido num olhar.</h2>
+    <div class="thumbs" role="img" aria-label="Quatro páginas de mapas ilustrados do material">
+      <div class="thumb"><span class="mtag">Módulo 01 · Mapa 10</span><h4>O trauma mora no corpo</h4><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="leaves" style="left:6px;bottom:4px;font-size:17px">🍂</span><span class="leaves" style="right:6px;bottom:4px;font-size:17px">🌿</span></div>
+      <div class="thumb"><span class="mtag">Módulo 07 · Mapa 90</span><h4>Sinais de reorganização</h4><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="leaves" style="left:6px;bottom:4px;font-size:17px">🌾</span><span class="leaves" style="right:6px;bottom:4px;font-size:17px">🍃</span></div>
+      <div class="thumb"><span class="mtag">Módulo 08 · Mapa 100</span><h4>Práticas da semana</h4><div class="gridcheck"><i class="done"></i><i class="done"></i><i></i><i class="done"></i><i></i><i></i><i></i><i class="done"></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i><i></i></div><div class="lines"><i></i><i></i></div></div>
+      <div class="thumb"><span class="mtag">Módulo 05 · Mapa 64</span><h4>O que atravessa gerações</h4><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="leaves" style="left:6px;bottom:4px;font-size:17px">🍃</span><span class="leaves" style="right:6px;bottom:4px;font-size:17px">🍂</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="modulos">
+  <div class="wrap">
+    <p class="kicker">Como está organizado</p>
+    <h2 class="title">Os 100 mapas, organizados em 8 módulos clínicos:</h2>
+    <div class="pill-count"><strong>100</strong><span>mapas, cada um com nome. Abra um módulo para ver a lista completa.</span></div>
+    <div class="modules">
+
+      <article class="module">
+        <span class="mtag">Módulo 1 · 12 mapas</span>
+        <h3>Fundamentos e Neurobiologia do Trauma</h3>
+        <p>A diferença biológica entre estresse e trauma. As estruturas cerebrais envolvidas quando o sistema sobrecarrega: amígdala, hipocampo e córtex pré-frontal.</p>
+        <details><summary>Ver todos os 12 mapas deste módulo <span class="plus">+</span></summary>
+        <ol>
+          <li>Estresse, trauma e trauma complexo: três curvas</li>
+          <li>O que torna um evento traumático (não é o evento)</li>
+          <li>A amígdala: o detector de fumaça do cérebro</li>
+          <li>Hipocampo e a memória sem linha do tempo</li>
+          <li>Córtex pré-frontal: o que sai do ar sob ameaça</li>
+          <li>Eixo HPA: a cascata do cortisol, passo a passo</li>
+          <li>Trauma “T” maiúsculo e trauma “t” minúsculo</li>
+          <li>Trauma agudo, crônico e do desenvolvimento</li>
+          <li>Neurocepção: o corpo percebe antes da mente</li>
+          <li>Trauma não é o que aconteceu, é o que ficou preso</li>
+          <li>Por que dois clientes reagem diferente ao mesmo fato</li>
+          <li>A janela do desenvolvimento: quando importa</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 2 · 15 mapas</span>
+        <h3>O Corpo e a Teoria Polivagal</h3>
+        <p>Diagramas práticos do nervo vago e das respostas de luta, fuga, congelamento e apaziguamento. Ilustrações para mapear o estado autonômico do cliente.</p>
+        <details><summary>Ver todos os 15 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="13">
+          <li>Os três circuitos autonômicos numa imagem</li>
+          <li>Vagal ventral: segurança e conexão</li>
+          <li>Sistema simpático: luta e fuga por dentro</li>
+          <li>Vagal dorsal: colapso e desligamento</li>
+          <li>A escada polivagal na prática clínica</li>
+          <li>Luta: como reconhecer no corpo e na sessão</li>
+          <li>Fuga: sinais somáticos e comportamentais</li>
+          <li>Congelamento: imobilidade com alarme ligado</li>
+          <li>Apaziguamento: a defesa que passa despercebida</li>
+          <li>Nervo vago: trajeto e órgãos alcançados</li>
+          <li>Tônus vagal e capacidade de regulação</li>
+          <li>Sinais sociais de segurança: rosto, voz e ouvido</li>
+          <li>Como a respiração muda em cada estado</li>
+          <li>Sintomas físicos por estado autonômico</li>
+          <li>A hierarquia das defesas: a ordem do corpo</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 3 · 13 mapas</span>
+        <h3>Janela de Tolerância e Regulação Somática</h3>
+        <p>Ferramentas visuais para ensinar o cliente a reconhecer hiper e hipoativação e usar aterramento e corregulação dentro da sessão.</p>
+        <details><summary>Ver todos os 13 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="28">
+          <li>A janela de tolerância, desenhada</li>
+          <li>Hiperativação: o que sente e o que mostra</li>
+          <li>Hipoativação: o que sente e o que mostra</li>
+          <li>Janela estreita x janela ampla</li>
+          <li>Como mapear a janela do cliente na sessão</li>
+          <li>Sinais de que o cliente saiu da janela</li>
+          <li>Aterramento: cinco portas de entrada</li>
+          <li>Orientação na sala: o exercício mais simples</li>
+          <li>Corregulação: seu sistema nervoso como recurso</li>
+          <li>Autorregulação x corregulação: quando usar cada uma</li>
+          <li>Recursos internos e externos: o inventário</li>
+          <li>Ampliar a janela: o que constrói capacidade</li>
+          <li>Regular antes de processar: por que a ordem importa</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 4 · 10 mapas</span>
+        <h3>Dissociação e Mecanismos de Defesa</h3>
+        <p>O espectro da dissociação estrutural, da despersonalização e da desrealização. Ilustrações para psicoeducar sobre o “disjuntor” protetor da mente.</p>
+        <details><summary>Ver todos os 10 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="41">
+          <li>O espectro da dissociação</li>
+          <li>Dissociação como disjuntor: a metáfora do quadro de luz</li>
+          <li>Despersonalização: estar fora de si</li>
+          <li>Desrealização: o mundo atrás de um vidro</li>
+          <li>Amnésia dissociativa e lacunas de memória</li>
+          <li>Dissociação estrutural: partes que vão e que ficam</li>
+          <li>Parte aparentemente normal x parte emocional</li>
+          <li>Sinais sutis de dissociação na sessão</li>
+          <li>O que fazer quando o cliente dissocia na sua frente</li>
+          <li>Dissociação, desatenção e sono: como diferenciar</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 5 · 15 mapas</span>
+        <h3>Apego e Trauma Relacional</h3>
+        <p>Estilos seguro, ansioso, evitativo e desorganizado. Um mapa das feridas do desenvolvimento e de como elas moldam transferência e relações.</p>
+        <details><summary>Ver todos os 15 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="51">
+          <li>Os quatro estilos de apego numa página</li>
+          <li>Apego seguro: como ele se constrói</li>
+          <li>Apego ansioso: o alarme que não desliga</li>
+          <li>Apego evitativo: autossuficiência como defesa</li>
+          <li>Apego desorganizado: quando quem protege ameaça</li>
+          <li>Trauma relacional x trauma de evento único</li>
+          <li>Feridas do desenvolvimento por idade</li>
+          <li>Negligência emocional: o trauma do que não houve</li>
+          <li>Ruptura e reparo: o mecanismo que cria segurança</li>
+          <li>O experimento do rosto imóvel e a ruptura</li>
+          <li>Apego e escolha de parceiros: o padrão que se repete</li>
+          <li>Transferência pela lente do apego</li>
+          <li>Contratransferência somática: o que seu corpo sente</li>
+          <li>Trauma transgeracional: o que se transmite</li>
+          <li>A relação terapêutica como experiência corretiva</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 6 · 12 mapas</span>
+        <h3>Gatilhos e Memória Implícita</h3>
+        <p>A anatomia dos flashbacks somáticos. Como explicar por que o corpo reage no presente como se a ameaça do passado estivesse acontecendo agora.</p>
+        <details><summary>Ver todos os 12 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="66">
+          <li>Memória explícita x memória implícita</li>
+          <li>Por que o corpo lembra o que a mente esqueceu</li>
+          <li>Anatomia de um gatilho: do estímulo à reação</li>
+          <li>Flashback somático: sem imagem, só sensação</li>
+          <li>A linha do tempo quebrada do trauma</li>
+          <li>Gatilhos sensoriais: cheiro, som, toque, luz</li>
+          <li>Gatilhos relacionais: tom de voz, olhar, ausência</li>
+          <li>Datas e aniversários: o calendário do corpo</li>
+          <li>O ciclo: gatilho → reação → vergonha → isolamento</li>
+          <li>Mapeando os gatilhos do cliente: ficha visual</li>
+          <li>Separar passado de presente: o aqui e agora</li>
+          <li>Por que “é só relaxar” não funciona num gatilho</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 7 · 13 mapas</span>
+        <h3>Caminhos de Integração e Cura Somática</h3>
+        <p>Guias visuais de pendulação, titulação e descarga neurogênica (Levine) para ajudar o sistema nervoso a se reorganizar com segurança.</p>
+        <details><summary>Ver todos os 13 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="78">
+          <li>As três fases do tratamento do trauma</li>
+          <li>Titulação: uma gota de cada vez</li>
+          <li>Pendulação: entre o desconforto e o recurso</li>
+          <li>O ciclo completo de ativação e descarga</li>
+          <li>Descarga neurogênica: tremor, calor, lágrimas</li>
+          <li>Recursos antes do acesso: construindo a base</li>
+          <li>Rastreando sensações na sessão</li>
+          <li>Ritmo do processamento: sinais de pressa demais</li>
+          <li>Defesas interrompidas: concluir o que foi cortado</li>
+          <li>Integração: quando o trauma vira memória</li>
+          <li>Crescimento pós-traumático: o que é e o que não é</li>
+          <li>Recaída não é recomeço: a espiral da recuperação</li>
+          <li>Sinais de que o sistema nervoso está se reorganizando</li>
+        </ol></details>
+      </article>
+
+      <article class="module">
+        <span class="mtag">Módulo 8 · 10 mapas</span>
+        <h3>Guia Rápido de Psicoeducação para a Sessão</h3>
+        <p>Folhas de uma página para mostrar ao cliente na hora, para ele entender rápido o que acontece com seus sintomas somáticos e físicos.</p>
+        <details><summary>Ver todos os 10 mapas deste módulo <span class="plus">+</span></summary>
+        <ol start="91">
+          <li>“Não é você. É o seu sistema nervoso.”</li>
+          <li>Por que meu corpo reage assim: em 60 segundos</li>
+          <li>O que está acontecendo comigo agora: folha de crise</li>
+          <li>Insônia, sobressalto e estado de alerta</li>
+          <li>Dor crônica e trauma: a ligação numa imagem</li>
+          <li>Sintomas digestivos e sistema nervoso</li>
+          <li>Por que eu congelo em vez de reagir</li>
+          <li>Por que eu tento agradar todo mundo</li>
+          <li>O que esperar da terapia</li>
+          <li>Meu plano de regulação: folha para levar para casa</li>
+        </ol></details>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="depoimentos">
+  <div class="wrap">
+    <h2 class="title">O que dizem na prática clínica</h2>
+    <div class="reserved">
+      <div class="stars" aria-hidden="true">★★★★★</div>
+      <p><b>Espaço reservado para depoimentos.</b><br>Os relatos de psicólogos e terapeutas que usam os mapas nas sessões serão publicados aqui.</p>
+    </div>
+  </div>
+</section>
+
+<section id="bonus">
+  <div class="wrap">
+    <h2 class="title">5 bônus exclusivos para apoiar as suas sessões:</h2>
+    <div class="bonuses">
+
+      <article class="bonus"><span class="btag">🎁 BÔNUS #1</span>
+        <div class="bgrid">
+          <div class="bmock" role="img" aria-label="Mockup da Ficha de Registro de Gatilhos"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-blue"><b>Ficha de Registro de Gatilhos</b><span>Para preencher entre sessões</span><span class="bic">🗂️</span></div></div>
+          <div><h3>Ficha de Registro de Gatilhos</h3>
+          <p>Entregue ao cliente e veja a semana dele antes mesmo de a sessão começar. Você já entra sabendo o que disparou, quando aconteceu e como o corpo reagiu.</p>
+          <div class="val"><s>R$ 19</s><span class="free">Grátis hoje</span></div></div>
+        </div>
+      </article>
+
+      <article class="bonus"><span class="btag">🎁 BÔNUS #2</span>
+        <div class="bgrid">
+          <div class="bmock" role="img" aria-label="Mockup de Psicopatologia Simplificada em 30 Mapas"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-teal"><b>Psicopatologia Simplificada</b><span>30 mapas visuais</span><span class="bic">🧭</span></div></div>
+          <div><h3>Psicopatologia Simplificada em 30 Mapas</h3>
+          <p>Ansiedade, depressão, TEPT, transtorno borderline e mais — cada quadro numa página. Entre na próxima sessão sabendo com o que está lidando, sem abrir o DSM.</p>
+          <div class="val"><s>R$ 27</s><span class="free">Grátis hoje</span></div></div>
+        </div>
+      </article>
+
+      <article class="bonus"><span class="btag">🎁 BÔNUS #3</span>
+        <div class="bgrid">
+          <div class="bmock" role="img" aria-label="Mockup dos Protocolos de Regulação e Resposta à Crise"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-orange"><b>Protocolos de Regulação</b><span>Resposta à crise</span><span class="bic">🛟</span></div></div>
+          <div><h3>Protocolos de Regulação e Resposta à Crise</h3>
+          <p>Cliente em pânico, dissociando ou congelado bem na sua frente? Tenha o passo a passo à mão para trazê-lo de volta com segurança, em minutos.</p>
+          <div class="val"><s>R$ 19</s><span class="free">Grátis hoje</span></div></div>
+        </div>
+      </article>
+
+      <article class="bonus"><span class="btag">🎁 BÔNUS #4</span>
+        <div class="bgrid">
+          <div class="bmock" role="img" aria-label="Mockup de Resposta Clínica à Sobrecarga e à Desconexão"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-navy"><b>Resposta Clínica</b><span>Sobrecarga e desconexão</span><span class="bic">📋</span></div></div>
+          <div><h3>Resposta Clínica à Sobrecarga e à Desconexão</h3>
+          <p>O cliente sobrecarrega ou parece se desligar no meio da sessão? Um guia prático com registro clínico breve para organizar o que você observa, ajustar a resposta e planejar o acompanhamento.</p>
+          <div class="val"><s>R$ 47</s><span class="free">Grátis hoje</span></div></div>
+        </div>
+      </article>
+
+      <article class="bonus"><span class="btag">🎁 BÔNUS #5</span>
+        <div class="bgrid">
+          <div class="bmock" role="img" aria-label="Mockup dos 36 Cartões Clínicos Ilustrados"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-gold"><b>36 Cartões Clínicos</b><span>Ilustrados · imprimir ou preencher</span><span class="bic">🃏</span></div></div>
+          <div><h3>36 Cartões Clínicos Ilustrados</h3>
+          <p>O cliente diz “a culpa foi minha”, mas não consegue ir além? Coloque um dos 36 cartões na mesa e dê um ponto de partida. Preencha o PDF junto ou imprima para as sessões.</p>
+          <div class="val"><s>R$ 67</s><span class="free">Grátis hoje</span></div></div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="license">
+      <div class="bolt" aria-hidden="true">⚡</div>
+      <h2>Licença de uso clínico incluída</h2>
+      <p>Com a licença, você pode usar os mapas no seu trabalho clínico sem pedir permissão a cada vez: mostrar na sessão, imprimir e entregar ao cliente como tarefa de casa.</p>
+      <ul>
+        <li>🖨️ Imprimir quantas vezes precisar</li>
+        <li>🏠 Entregar como tarefa de casa</li>
+        <li>🛋️ Presencial ou online</li>
+        <li>📱 Mostrar na tela da videochamada</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <div class="offer">
+      <h2>100 mapas de trauma + 5 bônus</h2>
+      <div class="pack" role="img" aria-label="Pacote com o livro azul Trauma Explicado e os materiais bônus">
+        <div class="fan f1"><span class="tag">Bônus</span><h4>Ficha de gatilhos</h4><div class="lines"><i></i><i></i><i></i></div></div>
+        <div class="fan f4"><span class="tag">Bônus</span><h4>36 cartões clínicos</h4><div class="lines"><i></i><i></i><i></i></div></div>
+        <div class="book">
+          <div class="bt">Trauma<br>Explicado</div>
+          <div class="bs">100 mapas visuais</div>
+          <div class="frame"><span class="stars">✦ ✦ ✦ ✦</span>
+            <svg width="40" height="80" viewBox="0 0 52 104" aria-hidden="true"><circle cx="26" cy="13" r="9" fill="#f3c94f"/><path d="M26 24c-7 0-11 5-11 13l3 22-4 38h8l4-32 4 32h8l-4-38 3-22c0-8-4-13-11-13z" fill="#0d2c47"/><path d="M15 38l-8 18M37 38l8 18" stroke="#0d2c47" stroke-width="6" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+      <p class="from">De <s>R$ 97</s> por apenas</p>
+      <div class="price"><small>R$</small> 27</div>
+      <span class="off">72% OFF · pagamento único</span>
+      <ul class="includes">
+        <li><span class="tick">✓</span> 100 mapas visuais em 8 módulos clínicos (PDF)</li>
+        <li><span class="tick">✓</span> Os 5 bônus: ficha de gatilhos, 30 mapas de psicopatologia, protocolos de crise, guia de sobrecarga e 36 cartões</li>
+        <li><span class="tick">✓</span> Licença de uso clínico: imprimir e entregar ao cliente</li>
+        <li><span class="tick">✓</span> Acesso imediato e vitalício, em português</li>
+        <li><span class="tick">✓</span> Garantia de 15 dias, sem perguntas</li>
+      </ul>
+      <div class="pay"><span>⚡ Pix</span><span>💳 Cartão de crédito</span><span>🔒 Pagamento único</span><span>♾️ Acesso vitalício</span></div>
+      <a class="cta" href="#oferta">QUERO ACESSO AGORA — R$ 27</a>
+      <p class="cta-sub">Pagamento único · acesso imediato e vitalício · arquivos em PDF de alta definição</p>
+    </div>
+
+    <div class="guarantee">
+      <div class="seal"><strong>15</strong><span>dias de garantia</span></div>
+      <p class="zero">Risco zero para a sua prática</p>
+      <h2>Garantia de 15 dias, sem perguntas</h2>
+      <p>Coloque os mapas para trabalhar nas suas sessões por 15 dias inteiros. Se você não sentir que o material facilitou suas explicações, engajou mais os clientes ou aumentou o valor percebido do seu atendimento, peça o reembolso: devolvemos <b>100% do seu dinheiro</b>, sem burocracia e sem perguntas.</p>
+    </div>
+  </div>
+</section>
+
+<section id="como-recebe">
+  <div class="wrap">
+    <h2 class="title">Como você recebe</h2>
+    <ol class="steps">
+      <li><span class="num">1</span><div><b>Finalize a compra com segurança</b><span>Pix ou cartão de crédito, pagamento único de R$ 27.</span></div></li>
+      <li><span class="num">2</span><div><b>Receba o link na hora</b><span>O download chega por WhatsApp e e-mail, assim que o pagamento é confirmado.</span></div></li>
+      <li><span class="num">3</span><div><b>Baixe os 100 mapas + os 5 bônus</b><span>PDFs de alta definição, prontos para ler na tela ou imprimir.</span></div></li>
+      <li><span class="num">4</span><div><b>Use na próxima sessão</b><span>Presencial ou online: mostre, imprima e entregue ao cliente como tarefa de casa.</span></div></li>
+    </ol>
+    <a class="cta" href="#oferta">QUERO A BIBLIOTECA + LICENÇA CLÍNICA</a>
+    <p class="cta-sub">R$ 27 · Pix e cartão · garantia de 15 dias com reembolso de 100%</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="title">Perguntas que os clínicos fazem</h2>
+    <div class="faq">
+      <details><summary>Posso entregar este material ao meu cliente? <span class="plus">+</span></summary>
+        <div class="ans">Sim. Ao adquirir a biblioteca, você recebe a Licença de Uso Clínico: pode imprimir as folhas, enviar ao cliente como tarefa de casa e usar os mapas nas suas apresentações e sessões, presenciais ou online.</div></details>
+      <details><summary>Como recebo os arquivos depois da compra? <span class="plus">+</span></summary>
+        <div class="ans">A entrega é imediata e automática. Assim que o pagamento (Pix ou cartão) é confirmado, você recebe os links de download por WhatsApp e por e-mail.</div></details>
+      <details><summary>Em que formato estão os mapas? <span class="plus">+</span></summary>
+        <div class="ans">Os 100 mapas visuais vêm em PDF de alta resolução, para ver na tela e imprimir com qualidade. Os bônus também são PDF, incluindo a ficha e os cartões preenchíveis.</div></details>
+      <details><summary>Funciona com a minha abordagem? <span class="plus">+</span></summary>
+        <div class="ans">Sim. A biblioteca cobre a neurobiologia e a fisiologia somática do trauma, então se encaixa em TCC, EMDR, Somatic Experiencing, terapia do esquema, psicanálise e abordagens integrativas.</div></details>
+      <details><summary>Como funciona a garantia de 15 dias? <span class="plus">+</span></summary>
+        <div class="ans">Baixe a biblioteca inteira e teste por 15 dias nas suas sessões. Se por qualquer motivo você sentir que ela não agrega à sua prática, é só mandar uma mensagem: reembolsamos 100% do pagamento, sem perguntas.</div></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="serif">Trauma Explicado — 100 Mapas Visuais</p>
+  <p>Material educativo de psicoeducação para psicólogos e terapeutas. Não substitui formação clínica, supervisão nem o julgamento profissional, e não promete cura ou resultados terapêuticos.</p>
+  <p>Pagamento único de R$ 27 via Pix ou cartão · garantia de 15 dias · entrega por WhatsApp e e-mail.</p>
+</footer>
+
+<script>
+(function(){
+  var track=document.getElementById('track');
+  var slides=track.children.length;
+  var dotsBox=document.getElementById('dots');
+  var idx=0;
+  function perView(){return window.innerWidth<=640?1:2;}
+  function maxIdx(){return Math.max(0,slides-perView());}
+  function renderDots(){
+    dotsBox.innerHTML='';
+    for(var i=0;i<=maxIdx();i++){
+      var d=document.createElement('i');
+      if(i===idx)d.className='on';
+      dotsBox.appendChild(d);
+    }
+  }
+  function go(n){
+    idx=n;
+    if(idx>maxIdx())idx=0;
+    if(idx<0)idx=maxIdx();
+    track.style.transform='translateX(-'+(idx*(100/perView()))+'%)';
+    renderDots();
+  }
+  document.getElementById('next').addEventListener('click',function(){go(idx+1);});
+  document.getElementById('prev').addEventListener('click',function(){go(idx-1);});
+  var startX=null;
+  track.addEventListener('touchstart',function(e){startX=e.touches[0].clientX;},{passive:true});
+  track.addEventListener('touchend',function(e){
+    if(startX===null)return;
+    var dx=e.changedTouches[0].clientX-startX;
+    if(dx<-40)go(idx+1); else if(dx>40)go(idx-1);
+    startX=null;
+  },{passive:true});
+  window.addEventListener('resize',function(){go(Math.min(idx,maxIdx()));});
+  go(0);
+})();
+</script>
+</body>
+</html>
