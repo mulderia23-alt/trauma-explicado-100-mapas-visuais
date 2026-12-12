@@ -12,8 +12,9 @@ Adaptação cultural para o Brasil da página original validada (Trauma Explaine
 
 1. Na Vercel, clique em **Add New → Project**.
 2. Importe o repositório `mulderia23-alt/trauma-explicado-100-mapas-visuais`.
-3. Framework Preset: **Other**.
-4. Build Command: deixe vazio. Output Directory: deixe vazio (a raiz já tem o `index.html`).
-5. Clique em **Deploy**.
+3. Project Name: **100mapastrauma-explicado** (o site no ar fica 100mapastrauma-explicado.vercel.app).
+4. Framework Preset: **Other**.
+5. Build Command: deixe vazio. Output Directory: deixe vazio (a raiz já tem o `index.html`).
+6. Clique em **Deploy**.
 
 Os botões de compra rolam para a seção de oferta até o checkout ser ligado.
