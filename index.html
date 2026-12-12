@@ -245,9 +245,185 @@ footer p{max-width:620px;margin:9px auto 0}
   .offer .price{font-size:54px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{transition:none}}
+
+/* ===== material visual identity (recreated from the reference) ===== */
+:root{--navy:#1d3557;--rust:#c65a2e;--olive:#7a8b3d;--mustard:#d9a441;--slate:#4a6fa5;--paper:#fffdf4;--panel-b:#e9f1f6;--panel-c:#fdf3d8;--panel-g:#eef3e0;--panel-p:#fdeee0}
+.sprig{position:absolute;width:13%;height:auto;pointer-events:none;z-index:1}
+.sprig.tl{left:1.5%;top:1%;color:var(--olive)}
+.sprig.tr{right:1.5%;top:1%;color:var(--slate);transform:scaleX(-1)}
+.sprig.bl{left:1.5%;bottom:1%;color:var(--slate);transform:scaleY(-1)}
+.sprig.br{right:1.5%;bottom:1%;color:var(--rust);transform:scale(-1,-1)}
+.burst{width:1.5em;height:1.5em;flex:0 0 auto}
+
+/* hero / offer stage: fan of illustrated sheets + blue book */
+.stage{container-type:inline-size;position:relative;max-width:560px;aspect-ratio:560/452;margin:22px auto 2px}
+.stage .hsheet{position:absolute;width:27%;aspect-ratio:3/4.25;background:var(--paper);border:1px solid #e6e0cd;border-radius:2.5% ;box-shadow:0 3cqw 6cqw rgba(16,28,44,.16);padding:1.7cqw 1.5cqw 1.4cqw;overflow:hidden;text-align:center}
+.hsheet .htag{display:inline-block;background:var(--rust);color:#fff;font-size:1.55cqw;font-weight:800;letter-spacing:.06em;padding:.5cqw 1.6cqw;border-radius:99px;text-transform:uppercase;white-space:nowrap}
+.hsheet h4{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:2.7cqw;line-height:1.15;text-transform:uppercase;margin:1.6cqw 0 .8cqw}
+.hsheet .hsub{color:var(--rust);font-size:1.7cqw;font-weight:700;line-height:1.25}
+.hsheet .sprig{width:16%}
+.hs1{left:0;top:16%;transform:rotate(-13deg)} .hs2{left:13%;top:3%;transform:rotate(-7deg)}
+.hs3{left:29%;top:0;transform:rotate(-2.5deg)} .hs4{right:29%;top:0;transform:rotate(2.5deg)}
+.hs5{right:13%;top:3%;transform:rotate(7deg)} .hs6{right:0;top:16%;transform:rotate(13deg)}
+.mini{margin-top:2cqw;text-align:left}
+.mini .mrow{display:flex;gap:1.2cqw;margin-bottom:1.2cqw}
+.mini .mbox{flex:1;border:.35cqw solid #9db4c6;border-radius:1.2cqw;padding:1.2cqw;font-size:1.55cqw;line-height:1.3;color:#41566b;background:#fff}
+.mini .mbox b{display:block;color:var(--navy);font-size:1.6cqw;text-transform:uppercase;letter-spacing:.03em}
+.mini .mbox.pb{background:var(--panel-b)} .mini .mbox.pc{background:var(--panel-c)} .mini .mbox.pg{background:var(--panel-g)} .mini .mbox.pp{background:var(--panel-p)}
+.mini .lines i{display:block;height:.9cqw;border-radius:1cqw;background:#cfdde6;margin:1.1cqw 0}
+.mini .lines i:nth-child(2n){background:#ecd9a8}.mini .lines i:nth-child(3n){width:70%}
+.mini .checks{display:grid;grid-template-columns:repeat(7,1fr);gap:.8cqw;margin-top:1.4cqw}
+.mini .checks i{aspect-ratio:1;border:.35cqw solid #7d97ab;border-radius:.6cqw;background:#fff}
+.mini .checks i.done{background:var(--teal);border-color:var(--teal)}
+.mini .bands i{display:block;border-radius:1cqw;color:#fff;font-style:normal;font-weight:800;font-size:1.7cqw;padding:1.3cqw 1.6cqw;margin-bottom:1cqw;text-transform:uppercase}
+.book2{position:absolute;left:50%;top:21%;transform:translateX(-50%);width:35%;aspect-ratio:3/4.35;background:linear-gradient(100deg,#124e80 0,#1b6fb5 7%,#2079c2 55%,#17649f 100%);border-radius:1cqw 2.2cqw 2.2cqw 1cqw;box-shadow:-2.5cqw 4cqw 7cqw rgba(16,28,44,.35),inset 1.6cqw 0 2.4cqw rgba(0,0,0,.28);color:#fff;padding:2.4cqw 2.2cqw 2cqw 3.4cqw;text-align:center;z-index:3}
+.book2:after{content:"";position:absolute;right:-1.1cqw;top:1.2cqw;bottom:-1.1cqw;width:1.1cqw;background:repeating-linear-gradient(180deg,#fff 0 .5cqw,#d9e2e8 .5cqw 1cqw);border-radius:0 1cqw 1cqw 0;z-index:-1}
+.book2 .bt{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:4.35cqw;white-space:nowrap;letter-spacing:.02em;line-height:1.12;text-transform:uppercase;text-shadow:0 .4cqw 1cqw rgba(0,0,0,.25)}
+.book2 .bs{font-size:1.85cqw;letter-spacing:.13em;text-transform:uppercase;color:#d3e9f6;margin-top:1.6cqw;line-height:1.55}
+.book2 .frame{border:.55cqw solid #fff;border-radius:.6cqw;margin:3.4cqw auto 0;width:72%;aspect-ratio:3/3.9;background:radial-gradient(circle at 50% 38%,#2a6ea6,#123f66 72%);position:relative;overflow:hidden;box-shadow:inset 0 0 4cqw rgba(0,0,0,.35)}
+.book2 .frame svg.fig{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);height:88%}
+.book2 .frame .sprig{width:26%}
+.book2 .frame .st{position:absolute;color:var(--gold-soft);font-size:2.4cqw;line-height:1}
+.stage.pack{max-width:430px;margin-top:14px}
+
+/* dense illustrated map pages */
+.mpage{container-type:inline-size;background:var(--paper);border:1px solid #e8e2cf;border-radius:8px;aspect-ratio:3/4.05;padding:5.5% 6% 4.5%;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(16,28,44,.09);display:flex;flex-direction:column;text-align:center}
+.mpage .mtag2{align-self:center;background:var(--rust);color:#fff;font-size:2.6cqw;font-weight:800;letter-spacing:.1em;padding:1cqw 3.4cqw;border-radius:99px;text-transform:uppercase;position:relative;z-index:2}
+.mpage h3{font-size:6.4cqw;font-weight:800;color:var(--navy);text-transform:uppercase;line-height:1.14;margin:2.6cqw 4% 1cqw;position:relative;z-index:2}
+.mpage .msub2{color:var(--rust);font-size:3.3cqw;font-weight:700;line-height:1.3;margin:0 6% 3.4cqw;position:relative;z-index:2}
+.mbody{flex:1;display:flex;flex-direction:column;gap:2.4cqw;position:relative;z-index:2;min-height:0}
+.mfoot{margin-top:3cqw;border:.45cqw solid #33506e;border-radius:2.4cqw;background:#fff;padding:2.6cqw 3cqw;display:flex;align-items:center;gap:2.4cqw;text-align:center;position:relative;z-index:2}
+.mfoot .burst{color:var(--mustard)} .mfoot .burst:last-child{color:var(--rust)}
+.mfoot p{flex:1;font-size:3.2cqw;line-height:1.35;color:#33465c;font-style:italic}
+.mfoot b{display:block;font-style:normal;color:var(--rust);letter-spacing:.09em;font-size:2.7cqw;text-transform:uppercase;margin-bottom:.6cqw}
+.ibox{border:.45cqw solid #33506e;border-radius:2.4cqw;background:#fff;padding:2.6cqw 3cqw;text-align:left}
+.ibox h5{font-family:"Source Sans 3",sans-serif;color:var(--navy);font-size:3cqw;font-weight:800;text-transform:uppercase;letter-spacing:.05em;text-align:center;margin-bottom:1.6cqw}
+.ibox p,.ibox li{font-size:3.05cqw;line-height:1.38;color:#41566b}
+.ibox.pb{background:var(--panel-b)} .ibox.pc{background:var(--panel-c)} .ibox.pg{background:var(--panel-g)} .ibox.pp{background:var(--panel-p)}
+.ask{display:flex;gap:2.4cqw;align-items:flex-start}
+.ask .q{flex:0 0 6.5cqw;width:6.5cqw;height:6.5cqw;border:.5cqw solid var(--navy);border-radius:50%;color:var(--navy);font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:4.2cqw;display:flex;align-items:center;justify-content:center;background:#fff}
+.ask b{display:block;color:var(--rust);font-size:2.7cqw;letter-spacing:.08em;text-transform:uppercase}
+.ask p{font-size:3.1cqw;line-height:1.35;color:#33465c;font-style:italic}
+/* transgenerational layout */
+.tgrid{display:grid;grid-template-columns:19% 1fr 23%;gap:2.4cqw;flex:1;min-height:0}
+.rail{display:flex;flex-direction:column;gap:2.4cqw}
+.rail .ibox{flex:1;padding:2.4cqw 2.2cqw}
+.rail .ic{font-size:5cqw;line-height:1.15;text-align:center;display:block}
+.rail p{text-align:center;font-size:2.85cqw}
+.gen{display:flex;flex-direction:column;gap:2.4cqw}
+.gen .ibox{flex:1;display:flex;flex-direction:column;justify-content:center;padding:2.2cqw 2.6cqw}
+.gen .via{text-align:center;font-size:2.6cqw;color:#7a8b99;font-style:italic;margin-top:.8cqw}
+.geno{display:flex;align-items:center;justify-content:center;gap:2cqw}
+.geno .who{border:.4cqw solid #9db4c6;background:#fff;border-radius:1.6cqw;font-size:2.55cqw;line-height:1.25;color:#41566b;padding:1.2cqw 1.6cqw;max-width:34%}
+.geno svg{width:26%;height:auto;flex:0 0 auto}
+/* weekly practices table */
+.ptable{border:.45cqw solid #33506e;border-radius:2.4cqw;overflow:hidden;background:#fff}
+.ptable table{width:100%;border-collapse:collapse}
+.ptable th,.ptable td{border-bottom:.3cqw solid #c3d2dd;border-right:.3cqw solid #c3d2dd;padding:1.7cqw 1cqw;font-size:2.7cqw;color:#41566b}
+.ptable th{background:var(--panel-b);color:var(--navy);font-weight:800;text-transform:uppercase}
+.ptable td.prac{text-align:left;width:38%;background:#fff}
+.ptable td.prac b{display:block;color:var(--navy);font-size:2.95cqw;text-transform:uppercase;line-height:1.25}
+.ptable td.prac span{font-size:2.6cqw;color:#7a8b99}
+.ptable tr:nth-child(even) td{background:#fdf8ea}
+.ptable td.prac .ic{float:left;font-size:5.4cqw;line-height:1;margin-right:2cqw}
+.ptable .cb{display:block;width:4.6cqw;height:4.6cqw;border:.45cqw solid #33506e;border-radius:.9cqw;margin:0 auto;background:#fff}
+.pcols{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:2.4cqw}
+.pcols .ibox{padding:2.4cqw}
+.ruled i{display:block;border-bottom:.35cqw solid #b9cdd6;height:5.4cqw}
+.pcols li{list-style:none;padding-left:4.6cqw;position:relative;margin-bottom:1.4cqw;font-size:2.9cqw}
+.pcols li:before{content:"✓";position:absolute;left:0;color:var(--rust);font-weight:900}
+/* window + ladder pages */
+.wband{border:.45cqw solid #33506e;border-radius:2.6cqw;padding:3cqw 3.4cqw;text-align:left;display:flex;gap:3cqw;align-items:center;flex:1}
+.wband .wic{font-size:8cqw;line-height:1}
+.wband b{display:block;color:var(--navy);font-size:3.6cqw;text-transform:uppercase;letter-spacing:.04em}
+.wband p{font-size:3.1cqw;color:#41566b;line-height:1.4}
+.wband.hyper{background:#fbe3d3}.wband.win{background:#d9edf2}.wband.hypo{background:#dde6f2}
+.wband .arrow{margin-left:auto;font-size:5cqw;color:var(--rust);font-weight:900}
+.lstep{border:.45cqw solid #33506e;border-radius:2.6cqw;padding:3cqw 3.4cqw;text-align:left;display:flex;gap:3cqw;align-items:center;flex:1}
+.lstep .face{flex:0 0 11cqw;width:11cqw;height:11cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:6.4cqw;background:#fff;border:.45cqw solid #33506e}
+.lstep b{display:block;color:var(--navy);font-size:3.6cqw;text-transform:uppercase}
+.lstep p{font-size:3.1cqw;color:#41566b;line-height:1.4}
+.lstep.s1{background:var(--panel-g);width:100%}.lstep.s2{background:var(--panel-c);width:93%;margin-left:7%}.lstep.s3{background:var(--panel-b);width:86%;margin-left:14%}
+.mcols{display:grid;grid-template-columns:1fr 1fr;gap:2.4cqw}
+
+/* four-map grid */
+.four{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:380px;margin:8px auto 0}
+.four .mpage{aspect-ratio:3/4.05;padding:6% 6% 5%}
+.four .mpage h3{font-size:6.8cqw}
+.four .mini{margin-top:3cqw}
+.four .mini .mbox{font-size:3.4cqw;padding:2.4cqw}
+.four .mini .mbox b{font-size:3.5cqw}
+.four .mini .lines i{height:1.8cqw;margin:2.2cqw 0}
+.four .mini .checks{gap:1.6cqw}.four .mini .checks i{border-width:.7cqw}
+.four .htag2{display:inline-block;background:var(--rust);color:#fff;font-size:3.2cqw;font-weight:800;letter-spacing:.06em;padding:1cqw 3cqw;border-radius:99px;text-transform:uppercase;align-self:center;position:relative;z-index:2}
+
+/* bonus mockups: white/blue clinical sheets, clipboard, tablet, cards */
+.bm{container-type:inline-size;position:relative;aspect-ratio:1/1.08}
+.sheet2{position:absolute;background:#fff;border:1px solid #d8e2e9;border-radius:3%;box-shadow:0 4cqw 9cqw rgba(16,28,44,.18);overflow:hidden}
+.sheet2 .sh{background:linear-gradient(90deg,#17649f,#1b6fb5);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:3.2cqw 4cqw;font-size:4.6cqw;line-height:1.25;text-align:center}
+.sheet2 .sb{padding:4cqw}
+.sheet2 .lines i{display:block;height:1.7cqw;border-radius:2cqw;background:#d3e0e8;margin:2.6cqw 0}
+.sheet2 .lines i:nth-child(2n){background:#ecd9a8}.sheet2 .lines i:nth-child(3n){width:68%}
+.sheet2 table{width:100%;border-collapse:collapse}
+.sheet2 td,.sheet2 th{border:.5cqw solid #b9cdd6;height:6.4cqw;font-size:3.6cqw;color:#41566b;padding:0 2cqw}
+.sheet2 th{background:var(--panel-b);color:var(--navy);text-transform:uppercase;font-size:3.4cqw}
+.clipboard{position:absolute;left:16%;bottom:0;width:62%;aspect-ratio:3/4.3;background:linear-gradient(150deg,#b07a45,#8a5a2e);border-radius:4cqw;box-shadow:0 5cqw 11cqw rgba(16,28,44,.3);transform:rotate(-4deg);padding:8cqw 5cqw 5cqw;z-index:3}
+.clipboard:before{content:"";position:absolute;top:-3.5cqw;left:50%;transform:translateX(-50%);width:34%;height:8cqw;background:linear-gradient(180deg,#e8edf0,#9fb0bc);border-radius:2.4cqw;box-shadow:inset 0 -1.4cqw 2cqw rgba(0,0,0,.25);z-index:2}
+.clipboard .sheet2{position:relative;inset:auto;width:100%;height:100%;box-shadow:none}
+.tablet{position:absolute;right:2%;top:0;width:58%;aspect-ratio:3/4.1;background:#22303e;border-radius:5cqw;padding:3.4cqw;box-shadow:0 5cqw 11cqw rgba(16,28,44,.3);transform:rotate(4deg)}
+.tablet .sheet2{position:relative;width:100%;height:100%;box-shadow:none;border:0}
+.fanpages{position:absolute;left:0;bottom:2%;width:74%;height:72%}
+.fanpages .sheet2{width:56%;aspect-ratio:3/4.2;left:22%;bottom:0;transform-origin:50% 100%}
+.fanpages .fp1{transform:rotate(-24deg)}.fanpages .fp2{transform:rotate(-12deg)}.fanpages .fp3{transform:rotate(0deg)}
+.booklet{position:absolute;right:0;bottom:0;width:58%;aspect-ratio:3/4.15;background:#fff;border:1px solid #d8e2e9;border-radius:2cqw 4cqw 4cqw 2cqw;box-shadow:-3cqw 5cqw 11cqw rgba(16,28,44,.25),inset 2.4cqw 0 3.4cqw rgba(29,53,87,.14);transform:rotate(5deg);padding:7cqw 5cqw 6cqw 8cqw;text-align:center;z-index:3}
+.booklet b{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:4.9cqw;line-height:1.22;text-transform:uppercase;display:block}
+.booklet span{display:block;color:var(--rust);font-weight:800;font-size:4.4cqw;letter-spacing:.08em;text-transform:uppercase;margin-top:2.6cqw}
+.booklet .dots-diagram{margin:6cqw auto 0;width:78%}
+.stack .sheet2{width:72%;aspect-ratio:3/4.2}
+.stack .st1{left:2%;top:6%;transform:rotate(-8deg)}
+.stack .st2{left:14%;top:2%;transform:rotate(-3deg)}
+.stack .st3{left:26%;top:0;transform:rotate(3deg);z-index:3}
+.stepnum{display:flex;gap:3.4cqw;align-items:center;margin-bottom:3.6cqw;text-align:left}
+.stepnum i{flex:0 0 8.5cqw;width:8.5cqw;height:8.5cqw;border-radius:50%;background:var(--rust);color:#fff;font-style:normal;font-weight:800;font-size:4.6cqw;display:flex;align-items:center;justify-content:center}
+.stepnum p{font-size:4.2cqw;line-height:1.3;color:#41566b}.stepnum p b{color:var(--navy);text-transform:uppercase;font-size:4.3cqw}
+.cardsfan{position:absolute;inset:8% 0 0}
+.cardsfan .card2{position:absolute;left:31%;bottom:0;width:38%;aspect-ratio:3/4.3;background:var(--paper);border:.6cqw solid #33506e;border-radius:4cqw;box-shadow:0 4cqw 9cqw rgba(16,28,44,.2);transform-origin:50% 108%;padding:5cqw 4cqw;text-align:center}
+.cardsfan .card2 .ic{font-size:11cqw;line-height:1.2;display:block}
+.cardsfan .card2 b{font-family:"Playfair Display",Georgia,serif;color:var(--navy);font-size:4.8cqw;line-height:1.25;display:block}
+.cardsfan .card2 span{color:var(--rust);font-size:3.6cqw;font-weight:700}
+.cardsfan .cf1{transform:rotate(-26deg)}.cardsfan .cf2{transform:rotate(-13deg)}.cardsfan .cf3{transform:rotate(0deg);z-index:2}
+.cardsfan .cf4{transform:rotate(13deg)}.cardsfan .cf5{transform:rotate(26deg)}
+@media (max-width:640px){
+  .stage{max-width:100%}
+  .bonus .bgrid{grid-template-columns:128px 1fr}
+  .four{max-width:340px}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprig" viewBox="0 0 60 92">
+    <path d="M32 90 C29 62 29 32 36 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <g fill="currentColor">
+      <ellipse cx="17" cy="74" rx="13" ry="6" transform="rotate(-38 17 74)"/>
+      <ellipse cx="46" cy="64" rx="13" ry="6" transform="rotate(34 46 64)" opacity=".72"/>
+      <ellipse cx="16" cy="52" rx="12" ry="5.6" transform="rotate(-40 16 52)" opacity=".85"/>
+      <ellipse cx="47" cy="42" rx="12" ry="5.6" transform="rotate(36 47 42)"/>
+      <ellipse cx="19" cy="31" rx="10.5" ry="5" transform="rotate(-42 19 31)" opacity=".72"/>
+      <ellipse cx="48" cy="21" rx="10" ry="4.8" transform="rotate(38 48 21)" opacity=".9"/>
+      <ellipse cx="37" cy="7" rx="5" ry="10" transform="rotate(14 37 7)"/>
+    </g>
+  </symbol>
+  <symbol id="burst" viewBox="0 0 40 40">
+    <polygon fill="currentColor" points="20,1 23.5,12 33,5 28,15 39,15 30,21 38,28 27,27 31,38 22,30 17,39 15,28 4,33 10,23 0,20 11,16 4,7 15,11 14,1"/>
+  </symbol>
+  <symbol id="geno" viewBox="0 0 64 44">
+    <circle cx="16" cy="14" r="10" fill="#fff" stroke="#33506e" stroke-width="2.4"/>
+    <rect x="39" y="4" width="20" height="20" fill="#fff" stroke="#33506e" stroke-width="2.4"/>
+    <path d="M26 14h13M32 14v12M32 26v10" stroke="#33506e" stroke-width="2.2" fill="none"/>
+    <circle cx="32" cy="40" r="3.4" fill="#c65a2e"/>
+  </symbol>
+</svg>
 
 <div class="topbar">Para psicólogos e terapeutas que atendem trauma</div>
 
@@ -257,20 +433,20 @@ footer p{max-width:620px;margin:9px auto 0}
     <h1>Aprenda toda a neurociência do trauma em <span class="hl">100 mapas visuais</span>, sem precisar atravessar 1.500 páginas.</h1>
     <p class="sub">Para psicólogos e terapeutas que atendem trauma: baseado no trabalho de <b>Van der Kolk, Levine e Porges</b> — em português, em mapas simples, para mostrar na sessão e o cliente levar para casa.</p>
 
-    <div class="mockup" role="img" aria-label="Livro azul Trauma Explicado cercado por mapas visuais ilustrados em leque">
-      <div class="fan f1"><span class="tag">Módulo 03 · Mapa 28</span><h4>Janela de tolerância</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Hiperativação, presença e desligamento numa imagem só.</div><span class="leaf" style="right:8px;bottom:6px">🍂</span></div>
-      <div class="fan f2"><span class="tag">Módulo 02 · Mapa 17</span><h4>A escada polivagal</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Segurança, luta/fuga e colapso: onde seu cliente está agora?</div><span class="leaf" style="right:8px;bottom:6px">🌿</span></div>
-      <div class="fan f3"><span class="tag">Módulo 06 · Mapa 68</span><h4>Anatomia de um gatilho</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Do estímulo à reação, passo a passo, sem jargão.</div><span class="leaf" style="left:8px;bottom:6px">🍃</span></div>
-      <div class="fan f4"><span class="tag">Módulo 08 · Mapa 99</span><h4>Práticas da semana</h4><div class="lines"><i></i><i></i><i></i><i></i></div><div class="box">Pequenos gestos de regulação entre uma sessão e outra.</div><span class="leaf" style="left:8px;bottom:6px">🌾</span></div>
-      <div class="book">
+    <div class="stage" role="img" aria-label="Livro azul Trauma Explicado cercado por seis folhas de mapas visuais ilustrados em leque">
+      <div class="hsheet hs1"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 03 · Mapa 35</span><h4>Corregulação</h4><p class="hsub">Seu sistema nervoso como recurso</p><div class="mini"><div class="mrow"><div class="mbox pb"><b>Presença</b>Voz calma, ritmo lento</div><div class="mbox pc"><b>Contato</b>Olhar e escuta</div></div><div class="lines"><i></i><i></i><i></i></div></div></div>
+      <div class="hsheet hs2"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 01 · Mapa 03</span><h4>A amígdala que não desliga</h4><p class="hsub">O detector de fumaça do cérebro</p><div class="mini"><div class="mrow"><div class="mbox pp"><b>Alarme</b>Perigo percebido</div><div class="mbox pb"><b>Corpo</b>Coração acelerado</div></div><div class="lines"><i></i><i></i><i></i></div></div></div>
+      <div class="hsheet hs3"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 05 · Mapa 64</span><h4>O que atravessa gerações</h4><p class="hsub">Silêncio e repetição familiar</p><div class="mini"><div class="mrow"><div class="mbox pg"><b>Avós</b>O que aconteceu</div><div class="mbox pc"><b>Pais</b>O que calou</div></div><div class="mrow"><div class="mbox pb"><b>Você</b>O que chegou até aqui</div></div></div></div>
+      <div class="hsheet hs4"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 02 · Mapa 24</span><h4>O rosto que acalma</h4><p class="hsub">Sinais sociais de segurança</p><div class="mini"><div class="mrow"><div class="mbox pc"><b>Rosto vivo</b>Expressão e olhar</div><div class="mbox pg"><b>Voz</b>Melodia que regula</div></div><div class="lines"><i></i><i></i><i></i></div></div></div>
+      <div class="hsheet hs5"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 08 · Mapa 100</span><h4>Pequenas práticas da semana</h4><p class="hsub">Folha de atividade entre sessões</p><div class="mini"><div class="checks"><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i></div><div class="lines"><i></i><i></i></div></div></div>
+      <div class="hsheet hs6"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 06 · Mapa 68</span><h4>Anatomia de um gatilho</h4><p class="hsub">Do estímulo à reação</p><div class="mini"><div class="bands"><i style="background:#e0703a">1 · Estímulo</i><i style="background:#d9a441">2 · Alarme</i><i style="background:#0e7fa8">3 · Reação</i></div></div></div>
+      <div class="book2">
         <div class="bt">Trauma<br>Explicado</div>
-        <div class="bs">100 mapas visuais<br>Trauma e sistema nervoso</div>
-        <div class="frame">
-          <span class="stars">✦ ✦ ✦ ✦ ✦ ✦</span>
-          <svg width="52" height="104" viewBox="0 0 52 104" aria-hidden="true"><circle cx="26" cy="13" r="9" fill="#f3c94f"/><path d="M26 24c-7 0-11 5-11 13l3 22-4 38h8l4-32 4 32h8l-4-38 3-22c0-8-4-13-11-13z" fill="#0d2c47"/><path d="M15 38l-8 18M37 38l8 18" stroke="#0d2c47" stroke-width="6" stroke-linecap="round"/></svg>
+        <div class="bs">100 mapas visuais sobre trauma<br>e o sistema nervoso</div>
+        <div class="frame"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg><span class="st" style="left:12%;top:9%">✦</span><span class="st" style="right:14%;top:16%">✦</span><span class="st" style="left:18%;top:34%">✦</span><span class="st" style="right:11%;top:42%">✦</span>
+          <svg class="fig" viewBox="0 0 60 120" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#0a2239"/><path d="M30 23c-8 0-12 6-12 15l3.4 24L16 112h8.4L30 76l5.6 36H44l-5.4-50L42 38c0-9-4-15-12-15z" fill="#0a2239"/><path d="M18.6 40 9 62M41.4 40 51 62" stroke="#0a2239" stroke-width="6.5" stroke-linecap="round"/><circle cx="30" cy="42" r="7.5" fill="#e0532f" opacity=".9"/><circle cx="30" cy="42" r="3.6" fill="#f3c94f"/></svg>
         </div>
       </div>
-      <div class="price-seal"><small>Hoje por</small><strong>R$ 27</strong><span>Pix e cartão</span></div>
     </div>
 
     <div class="checkbox-card">
@@ -296,45 +472,67 @@ footer p{max-width:620px;margin:9px auto 0}
     <div class="carousel">
       <div class="viewport">
         <div class="track" id="track">
-          <div class="slide"><article class="map-page">
-            <span class="leaves" style="left:8px;top:8px">🍂</span><span class="leaves" style="right:8px;top:8px">🌿</span>
-            <span class="mtag">Módulo 03 · Mapa 28</span>
-            <h3>Janela de tolerância</h3><p class="msub">Onde o sistema nervoso consegue pensar e sentir</p>
-            <div class="band hyper"><b>▲ Hiperativação</b><span>Ansiedade, irritação, coração acelerado, vontade de fugir ou brigar</span></div>
-            <div class="band window"><b>● Dentro da janela</b><span>Presença, curiosidade, respiração solta, dá para elaborar</span></div>
-            <div class="band hypo"><b>▼ Hipoativação</b><span>Apatia, dormência, vazio, desligamento, “não sinto nada”</span></div>
-            <div class="foot"><b>Mensagem central</b>Regular primeiro, processar depois: fora da janela, ninguém aprende.</div>
+          <div class="slide"><article class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg>
+            <span class="mtag2">Módulo 05 · Mapa visual 64</span>
+            <h3>Trauma transgeracional: o que atravessa gerações</h3>
+            <p class="msub2">Epigenética, silêncio e repetição familiar</p>
+            <div class="mbody"><div class="tgrid">
+              <div class="rail"><div class="ibox"><h5>Como atravessa</h5><span class="ic">🧬</span><p><b>Epigenética:</b> marcas na expressão dos genes</p><span class="ic">👥</span><p><b>Vínculo:</b> o sistema nervoso aprende com o outro</p><span class="ic">💬</span><p><b>Narrativa:</b> o que não se diz também se conta</p></div></div>
+              <div class="gen">
+                <div class="ibox pb"><h5>Avós · o que aconteceu</h5><div class="geno"><span class="who">Guerra, fome, perda</span><svg><use href="#geno"/></svg><span class="who">Violência que não pôde ser dita</span></div><p class="via">atravessa pelo comportamento</p></div>
+                <div class="ibox pc"><h5>Pais · o que foi passado em silêncio</h5><div class="geno"><span class="who">Silêncio sobre o passado</span><svg><use href="#geno"/></svg><span class="who">Regras rígidas de sobrevivência</span></div><p class="via">atravessa pelo silêncio</p></div>
+                <div class="ibox pg"><h5>Você · o que chegou até aqui</h5><div class="geno"><span class="who">Medos sem origem clara</span><svg><use href="#geno"/></svg><span class="who">Lealdade invisível à família</span></div><p class="via">atravessa pelo corpo</p></div>
+              </div>
+              <div class="rail">
+                <div class="ibox pp"><h5>Sinais clínicos</h5><p>Padrões que se repetem entre gerações</p><p>Temas proibidos na família</p><p>Culpa sem motivo próprio</p><p>“Aqui sempre foi assim”</p></div>
+                <div class="ibox ask"><span class="q">?</span><div><b>Na sessão, pergunte</b><p>“O que na sua família nunca pôde ser dito?”</p></div></div>
+              </div>
+            </div></div>
+            <div class="mfoot"><svg class="burst"><use href="#burst"/></svg><p><b>Mensagem central</b>Nem toda dor que você carrega começou com você — e nomear a história é como ela para de avançar.</p><svg class="burst"><use href="#burst"/></svg></div>
           </article></div>
-          <div class="slide"><article class="map-page">
-            <span class="leaves" style="left:8px;top:8px">🌾</span><span class="leaves" style="right:8px;top:8px">🍃</span>
-            <span class="mtag">Módulo 02 · Mapa 17</span>
-            <h3>Teoria polivagal</h3><p class="msub">Três estados, uma escada — Porges</p>
-            <div class="ladder">
-              <div class="step s1"><b>1 · Vagal ventral</b><span>Segurança e conexão: rosto vivo, voz com melodia, contato</span></div>
-              <div class="step s2"><b>2 · Simpático</b><span>Luta e fuga: mobilização, tensão, urgência no corpo</span></div>
-              <div class="step s3"><b>3 · Vagal dorsal</b><span>Colapso: desligamento, imobilidade, energia no mínimo</span></div>
+          <div class="slide"><article class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg>
+            <span class="mtag2">Módulo 08 · Mapa visual 100</span>
+            <h3>Pequenas práticas para a semana</h3>
+            <p class="msub2">Folha de atividade entre sessões</p>
+            <div class="mbody">
+              <div class="ptable"><table><tr><th></th><th>Seg</th><th>Ter</th><th>Qua</th><th>Qui</th><th>Sex</th><th>Sáb</th><th>Dom</th></tr><tr><td class="prac"><span class="ic">🫁</span><b>Respire pelo nariz</b><span>2 minutos</span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr><tr><td class="prac"><span class="ic">🦶</span><b>Sinta os pés no chão</b><span>1 minuto</span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr><tr><td class="prac"><span class="ic">🚶</span><b>Mova o corpo</b><span>10 minutos</span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr><tr><td class="prac"><span class="ic">👁️</span><b>Olhe ao redor e nomeie 5 coisas</b><span>na hora do aperto</span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr><tr><td class="prac"><span class="ic">💬</span><b>Fale com alguém</b><span>uma vez ao dia</span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td><td><span class="cb"></span></td></tr></table></div>
+              <div class="pcols">
+                <div class="ibox"><h5>O que percebi esta semana</h5><div class="ruled"><i></i><i></i><i></i></div></div>
+                <div class="ibox pc"><h5>Regras</h5><ul><li>Um pouco por dia vale mais que muito de uma vez</li><li>Perder um dia não é problema</li><li>Marque o que fez, não o que faltou</li></ul></div>
+                <div class="ibox ask"><span class="q">?</span><div><b>Na sessão, pergunte</b><p>“Qual destas práticas o seu corpo mais gostou?”</p></div></div>
+              </div>
             </div>
-            <div class="foot"><b>Na sessão, pergunte</b>“Em qual degrau você sente que está agora?”</div>
+            <div class="mfoot"><svg class="burst"><use href="#burst"/></svg><p><b>Mensagem central</b>Regulação não se aprende na teoria: ela se constrói em pequenos momentos repetidos ao longo da semana.</p><svg class="burst"><use href="#burst"/></svg></div>
           </article></div>
-          <div class="slide"><article class="map-page">
-            <span class="leaves" style="left:8px;top:8px">🍃</span><span class="leaves" style="right:8px;top:8px">🍂</span>
-            <span class="mtag">Módulo 02 · Mapa 20</span>
-            <h3>Resposta de congelamento</h3><p class="msub">Imobilidade com o alarme ligado por dentro</p>
-            <div class="center" style="font-size:44px;line-height:1.1">🧍‍♀️⏸️</div>
-            <div class="chips"><span class="chip">Corpo travado</span><span class="chip">Mente acelerada</span><span class="chip">Voz que some</span><span class="chip">Olhar fixo</span><span class="chip">Respiração presa</span><span class="chip">“Eu sabia, mas não consegui”</span></div>
-            <div class="foot"><b>Mensagem central</b>Não é fraqueza nem escolha: é o corpo freando para sobreviver.</div>
-          </article></div>
-          <div class="slide"><article class="map-page">
-            <span class="leaves" style="left:8px;top:8px">🌿</span><span class="leaves" style="right:8px;top:8px">🌾</span>
-            <span class="mtag">Módulo 06 · Mapa 68</span>
-            <h3>Anatomia de um gatilho</h3><p class="msub">Do estímulo à reação em segundos</p>
-            <div class="cycle">
-              <div class="node"><span class="ic">👂</span><b>1 · Estímulo</b><span>Um tom de voz, um cheiro, um olhar</span></div>
-              <div class="node"><span class="ic">🚨</span><b>2 · Alarme</b><span>O corpo reconhece perigo antigo</span></div>
-              <div class="node"><span class="ic">🌊</span><b>3 · Reação</b><span>Explosão, fuga, congelamento</span></div>
-              <div class="node"><span class="ic">🫂</span><b>4 · Depois</b><span>Vergonha, cansaço, isolamento</span></div>
+          <div class="slide"><article class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg>
+            <span class="mtag2">Módulo 03 · Mapa visual 28</span>
+            <h3>Janela de tolerância</h3>
+            <p class="msub2">Onde o sistema nervoso consegue pensar e sentir</p>
+            <div class="mbody">
+              <div class="wband hyper"><span class="wic">🔥</span><div><b>Hiperativação</b><p>Ansiedade, irritação, coração acelerado, vontade de fugir ou brigar. O alarme está alto demais.</p></div><span class="arrow">▲</span></div>
+              <div class="wband win"><span class="wic">🌿</span><div><b>Dentro da janela</b><p>Presença, curiosidade, respiração solta. É aqui que dá para elaborar, aprender e se conectar.</p></div><span class="arrow">●</span></div>
+              <div class="wband hypo"><span class="wic">🌫️</span><div><b>Hipoativação</b><p>Apatia, dormência, vazio, desligamento. “Não sinto nada” também é o corpo se protegendo.</p></div><span class="arrow">▼</span></div>
+              <div class="mcols">
+                <div class="ibox pp"><h5>Sinais de saída</h5><p>Olhar fixo, voz que some, tensão súbita, vontade de encerrar a sessão.</p></div>
+                <div class="ibox pg"><h5>Como voltar</h5><p>Aterramento, orientação na sala, respiração lenta e corregulação.</p></div>
+              </div>
             </div>
-            <div class="foot"><b>Na sessão, pergunte</b>“O que o seu corpo ouviu antes de você perceber?”</div>
+            <div class="mfoot"><svg class="burst"><use href="#burst"/></svg><p><b>Mensagem central</b>Regular primeiro, processar depois: fora da janela, ninguém aprende.</p><svg class="burst"><use href="#burst"/></svg></div>
+          </article></div>
+          <div class="slide"><article class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg>
+            <span class="mtag2">Módulo 02 · Mapa visual 17</span>
+            <h3>Teoria polivagal</h3>
+            <p class="msub2">Três estados, uma escada — Stephen Porges</p>
+            <div class="mbody">
+              <div class="lstep s1"><span class="face">😊</span><div><b>1 · Vagal ventral</b><p>Segurança e conexão: rosto vivo, voz com melodia, contato visual e escuta.</p></div></div>
+              <div class="lstep s2"><span class="face">😤</span><div><b>2 · Simpático</b><p>Luta e fuga: mobilização, tensão muscular, urgência e coração acelerado.</p></div></div>
+              <div class="lstep s3"><span class="face">😶</span><div><b>3 · Vagal dorsal</b><p>Colapso: desligamento, imobilidade, energia no mínimo, corpo “desligado”.</p></div></div>
+              <div class="mcols">
+                <div class="ibox pb"><h5>O corpo decide antes</h5><p>A neurocepção avalia segurança sem passar pela consciência.</p></div>
+                <div class="ibox ask"><span class="q">?</span><div><b>Na sessão, pergunte</b><p>“Em qual degrau você sente que está agora?”</p></div></div>
+              </div>
+            </div>
+            <div class="mfoot"><svg class="burst"><use href="#burst"/></svg><p><b>Mensagem central</b>Não é escolha nem fraqueza: é o sistema nervoso subindo e descendo a escada para proteger você.</p><svg class="burst"><use href="#burst"/></svg></div>
           </article></div>
         </div>
       </div>
@@ -356,11 +554,8 @@ footer p{max-width:620px;margin:9px auto 0}
 <section>
   <div class="wrap">
     <h2 class="title">Cada uma das 100 páginas foi desenhada para ser bonita e fazer sentido num olhar.</h2>
-    <div class="thumbs" role="img" aria-label="Quatro páginas de mapas ilustrados do material">
-      <div class="thumb"><span class="mtag">Módulo 01 · Mapa 10</span><h4>O trauma mora no corpo</h4><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="leaves" style="left:6px;bottom:4px;font-size:17px">🍂</span><span class="leaves" style="right:6px;bottom:4px;font-size:17px">🌿</span></div>
-      <div class="thumb"><span class="mtag">Módulo 07 · Mapa 90</span><h4>Sinais de reorganização</h4><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="leaves" style="left:6px;bottom:4px;font-size:17px">🌾</span><span class="leaves" style="right:6px;bottom:4px;font-size:17px">🍃</span></div>
-      <div class="thumb"><span class="mtag">Módulo 08 · Mapa 100</span><h4>Práticas da semana</h4><div class="gridcheck"><i class="done"></i><i class="done"></i><i></i><i class="done"></i><i></i><i></i><i></i><i class="done"></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i><i></i></div><div class="lines"><i></i><i></i></div></div>
-      <div class="thumb"><span class="mtag">Módulo 05 · Mapa 64</span><h4>O que atravessa gerações</h4><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="leaves" style="left:6px;bottom:4px;font-size:17px">🍃</span><span class="leaves" style="right:6px;bottom:4px;font-size:17px">🍂</span></div>
+    <div class="four" role="img" aria-label="Quatro páginas de mapas ilustrados do material: trauma no corpo, sinais de reorganização, práticas da semana e trauma transgeracional">
+<div class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg><span class="htag2">Módulo 01 · Mapa 10</span><h3>O trauma não é o evento: é o que fica no corpo</h3><div class="mini"><svg viewBox="0 0 200 74" style="width:100%;margin-top:2cqw" aria-hidden="true"><path d="M6 62 C40 62 48 18 78 18 C104 18 108 48 132 48 C158 48 168 30 194 30" fill="none" stroke="#c65a2e" stroke-width="4" stroke-linecap="round"/><path d="M6 68h188" stroke="#9db4c6" stroke-width="2.5"/><circle cx="78" cy="18" r="6" fill="#1d3557"/><circle cx="132" cy="48" r="6" fill="#0e7fa8"/></svg><div class="mrow"><div class="mbox pb"><b>Amígdala</b>Alarme ligado</div><div class="mbox pc"><b>Hipocampo</b>Memória sem data</div></div><div class="mrow"><div class="mbox pg"><b>O que torna traumático</b>Não é o fato, é a sobrecarga</div></div></div></div><div class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg><span class="htag2">Módulo 07 · Mapa 90</span><h3>Sinais de que a reorganização está acontecendo</h3><div class="mini"><div class="mrow"><div class="mbox pg"><b>✓ Sono</b>Mais contínuo</div><div class="mbox pb"><b>✓ Corpo</b>Menos sobressalto</div></div><div class="mrow"><div class="mbox pc"><b>✓ Vínculo</b>Mais presença</div><div class="mbox pp"><b>✓ Escolha</b>Responder, não reagir</div></div><div class="lines"><i></i><i></i></div></div></div><div class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg><span class="htag2">Módulo 08 · Mapa 100</span><h3>Pequenas práticas para a semana</h3><div class="mini"><div class="checks"><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i></div><div class="mrow" style="margin-top:2.4cqw"><div class="mbox pc"><b>Regra</b>Um pouco por dia</div><div class="mbox pb"><b>Entre sessões</b>Marque o que fez</div></div></div></div><div class="mpage"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg><span class="htag2">Módulo 05 · Mapa 64</span><h3>Trauma transgeracional: o que atravessa gerações</h3><div class="mini"><div class="mrow"><div class="mbox pb"><b>Avós</b>O que aconteceu</div><div class="mbox pc"><b>Pais</b>O que calou</div></div><div class="mrow"><div class="mbox pg"><b>Você</b>O que chegou até aqui</div></div><div class="lines"><i></i><i></i></div></div></div>
     </div>
   </div>
 </section>
@@ -565,7 +760,7 @@ footer p{max-width:620px;margin:9px auto 0}
 
       <article class="bonus"><span class="btag">🎁 BÔNUS #1</span>
         <div class="bgrid">
-          <div class="bmock" role="img" aria-label="Mockup da Ficha de Registro de Gatilhos"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-blue"><b>Ficha de Registro de Gatilhos</b><span>Para preencher entre sessões</span><span class="bic">🗂️</span></div></div>
+          <div class="bm" role="img" aria-label="Prancheta com a Ficha de Registro de Gatilhos e folhas clínicas ao fundo"><div class="sheet2 " style="left:0;top:4%;width:52%;aspect-ratio:3/4.2;transform:rotate(-11deg)"><div class="sh">Janela de tolerância</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div></div></div><div class="sheet2 " style="right:0;top:2%;width:54%;aspect-ratio:3/4.2;transform:rotate(9deg)"><div class="sh">Registro da semana</div><div class="sb"><table><tr><th>Dia</th><th>Gatilho</th><th>Corpo</th></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table></div></div><div class="clipboard"><div class="sheet2 " style=""><div class="sh">Ficha de registro de gatilhos</div><div class="sb"><table><tr><th>Dia</th><th>Gatilho</th><th>Corpo</th></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><div class="lines"><i></i><i></i><i></i><i></i></div></div></div></div></div>
           <div><h3>Ficha de Registro de Gatilhos</h3>
           <p>Entregue ao cliente e veja a semana dele antes mesmo de a sessão começar. Você já entra sabendo o que disparou, quando aconteceu e como o corpo reagiu.</p>
           <div class="val"><s>R$ 19</s><span class="free">Grátis hoje</span></div></div>
@@ -574,7 +769,7 @@ footer p{max-width:620px;margin:9px auto 0}
 
       <article class="bonus"><span class="btag">🎁 BÔNUS #2</span>
         <div class="bgrid">
-          <div class="bmock" role="img" aria-label="Mockup de Psicopatologia Simplificada em 30 Mapas"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-teal"><b>Psicopatologia Simplificada</b><span>30 mapas visuais</span><span class="bic">🧭</span></div></div>
+          <div class="bm" role="img" aria-label="Leque de páginas de mapas de psicopatologia, tablet e livreto Psicopatologia Simplificada"><div class="tablet"><div class="sheet2 " style=""><div class="sh">Ansiedade</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div><div class="lines"><i></i><i></i><i></i><i></i></div></div></div></div><div class="fanpages"><div class="sheet2 fp1" style=""><div class="sh">TEPT</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div></div></div><div class="sheet2 fp2" style=""><div class="sh">Depressão</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div></div></div><div class="sheet2 fp3" style=""><div class="sh">Borderline</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div></div></div></div><div class="booklet"><b>Psicopatologia simplificada</b><span>30 mapas visuais</span><svg class="dots-diagram" viewBox="0 0 160 92" aria-hidden="true"><g fill="#1b6fb5"><circle cx="24" cy="22" r="9"/><circle cx="62" cy="14" r="7" fill="#d9a441"/><circle cx="102" cy="24" r="10" fill="#c65a2e"/><circle cx="138" cy="14" r="7" fill="#7a8b3d"/><circle cx="42" cy="56" r="8" fill="#0e7fa8"/><circle cx="84" cy="62" r="11" fill="#1d3557"/><circle cx="126" cy="54" r="8" fill="#d9a441"/></g><path d="M24 22 62 14 102 24 138 14M42 56 84 62 126 54M62 14 42 56M102 24 84 62" stroke="#9db4c6" stroke-width="2.4" fill="none"/></svg></div></div>
           <div><h3>Psicopatologia Simplificada em 30 Mapas</h3>
           <p>Ansiedade, depressão, TEPT, transtorno borderline e mais — cada quadro numa página. Entre na próxima sessão sabendo com o que está lidando, sem abrir o DSM.</p>
           <div class="val"><s>R$ 27</s><span class="free">Grátis hoje</span></div></div>
@@ -583,7 +778,7 @@ footer p{max-width:620px;margin:9px auto 0}
 
       <article class="bonus"><span class="btag">🎁 BÔNUS #3</span>
         <div class="bgrid">
-          <div class="bmock" role="img" aria-label="Mockup dos Protocolos de Regulação e Resposta à Crise"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-orange"><b>Protocolos de Regulação</b><span>Resposta à crise</span><span class="bic">🛟</span></div></div>
+          <div class="bm stack" role="img" aria-label="Pilha de folhas dos Protocolos de Regulação e Resposta à Crise com passo a passo numerado"><div class="sheet2 st1" style=""><div class="sh">Pânico</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div></div></div><div class="sheet2 st2" style=""><div class="sh">Dissociação</div><div class="sb"><div class="lines"><i></i><i></i><i></i><i></i></div></div></div><div class="sheet2 st3" style=""><div class="sh">Protocolos de regulação</div><div class="sb"><div class="stepnum"><i>1</i><p><b>Pare</b><br>Interrompa o acesso</p></div><div class="stepnum"><i>2</i><p><b>Oriente</b><br>Nomeie a sala</p></div><div class="stepnum"><i>3</i><p><b>Aterre</b><br>Pés no chão</p></div><div class="stepnum"><i>4</i><p><b>Respire</b><br>Expiração longa</p></div></div></div></div>
           <div><h3>Protocolos de Regulação e Resposta à Crise</h3>
           <p>Cliente em pânico, dissociando ou congelado bem na sua frente? Tenha o passo a passo à mão para trazê-lo de volta com segurança, em minutos.</p>
           <div class="val"><s>R$ 19</s><span class="free">Grátis hoje</span></div></div>
@@ -592,7 +787,7 @@ footer p{max-width:620px;margin:9px auto 0}
 
       <article class="bonus"><span class="btag">🎁 BÔNUS #4</span>
         <div class="bgrid">
-          <div class="bmock" role="img" aria-label="Mockup de Resposta Clínica à Sobrecarga e à Desconexão"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-navy"><b>Resposta Clínica</b><span>Sobrecarga e desconexão</span><span class="bic">📋</span></div></div>
+          <div class="bm" role="img" aria-label="Guia de Resposta Clínica à Sobrecarga e à Desconexão com ficha de registro clínico"><div class="sheet2 " style="left:0;top:8%;width:56%;aspect-ratio:3/4.2;transform:rotate(-8deg)"><div class="sh">Registro clínico breve</div><div class="sb"><table><tr><th>Dia</th><th>Gatilho</th><th>Corpo</th></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table><div class="lines"><i></i><i></i><i></i><i></i></div></div></div><div class="booklet"><b>Resposta clínica</b><span>Sobrecarga e desconexão</span><svg class="dots-diagram" viewBox="0 0 160 92" aria-hidden="true"><g fill="#1b6fb5"><circle cx="24" cy="22" r="9"/><circle cx="62" cy="14" r="7" fill="#d9a441"/><circle cx="102" cy="24" r="10" fill="#c65a2e"/><circle cx="138" cy="14" r="7" fill="#7a8b3d"/><circle cx="42" cy="56" r="8" fill="#0e7fa8"/><circle cx="84" cy="62" r="11" fill="#1d3557"/><circle cx="126" cy="54" r="8" fill="#d9a441"/></g><path d="M24 22 62 14 102 24 138 14M42 56 84 62 126 54M62 14 42 56M102 24 84 62" stroke="#9db4c6" stroke-width="2.4" fill="none"/></svg></div></div>
           <div><h3>Resposta Clínica à Sobrecarga e à Desconexão</h3>
           <p>O cliente sobrecarrega ou parece se desligar no meio da sessão? Um guia prático com registro clínico breve para organizar o que você observa, ajustar a resposta e planejar o acompanhamento.</p>
           <div class="val"><s>R$ 47</s><span class="free">Grátis hoje</span></div></div>
@@ -601,7 +796,7 @@ footer p{max-width:620px;margin:9px auto 0}
 
       <article class="bonus"><span class="btag">🎁 BÔNUS #5</span>
         <div class="bgrid">
-          <div class="bmock" role="img" aria-label="Mockup dos 36 Cartões Clínicos Ilustrados"><div class="page"><i></i><i></i><i></i><i></i><i></i></div><div class="cover c-gold"><b>36 Cartões Clínicos</b><span>Ilustrados · imprimir ou preencher</span><span class="bic">🃏</span></div></div>
+          <div class="bm" role="img" aria-label="Leque dos 36 Cartões Clínicos Ilustrados"><div class="cardsfan"><div class="card2 cf1"><span class="ic">🌧️</span><b>“Não sinto nada”</b><span>desligamento</span></div><div class="card2 cf2"><span class="ic">🔥</span><b>“Explodi de novo”</b><span>hiperativação</span></div><div class="card2 cf3"><span class="ic">💭</span><b>“A culpa foi minha”</b><span>comece por aqui</span></div><div class="card2 cf4"><span class="ic">🧊</span><b>“Travei”</b><span>congelamento</span></div><div class="card2 cf5"><span class="ic">🫂</span><b>“Preciso agradar”</b><span>apaziguamento</span></div></div></div>
           <div><h3>36 Cartões Clínicos Ilustrados</h3>
           <p>O cliente diz “a culpa foi minha”, mas não consegue ir além? Coloque um dos 36 cartões na mesa e dê um ponto de partida. Preencha o PDF junto ou imprima para as sessões.</p>
           <div class="val"><s>R$ 67</s><span class="free">Grátis hoje</span></div></div>
@@ -628,17 +823,21 @@ footer p{max-width:620px;margin:9px auto 0}
   <div class="wrap">
     <div class="offer">
       <h2>100 mapas de trauma + 5 bônus</h2>
-      <div class="pack" role="img" aria-label="Pacote com o livro azul Trauma Explicado e os materiais bônus">
-        <div class="fan f1"><span class="tag">Bônus</span><h4>Ficha de gatilhos</h4><div class="lines"><i></i><i></i><i></i></div></div>
-        <div class="fan f4"><span class="tag">Bônus</span><h4>36 cartões clínicos</h4><div class="lines"><i></i><i></i><i></i></div></div>
-        <div class="book">
-          <div class="bt">Trauma<br>Explicado</div>
-          <div class="bs">100 mapas visuais</div>
-          <div class="frame"><span class="stars">✦ ✦ ✦ ✦</span>
-            <svg width="40" height="80" viewBox="0 0 52 104" aria-hidden="true"><circle cx="26" cy="13" r="9" fill="#f3c94f"/><path d="M26 24c-7 0-11 5-11 13l3 22-4 38h8l4-32 4 32h8l-4-38 3-22c0-8-4-13-11-13z" fill="#0d2c47"/><path d="M15 38l-8 18M37 38l8 18" stroke="#0d2c47" stroke-width="6" stroke-linecap="round"/></svg>
-          </div>
+      <div class="stage pack" role="img" aria-label="Pacote completo: livro azul Trauma Explicado com os mapas e os materiais bônus em leque">
+      <div class="hsheet hs1"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 03 · Mapa 35</span><h4>Corregulação</h4><p class="hsub">Seu sistema nervoso como recurso</p><div class="mini"><div class="mrow"><div class="mbox pb"><b>Presença</b>Voz calma, ritmo lento</div><div class="mbox pc"><b>Contato</b>Olhar e escuta</div></div><div class="lines"><i></i><i></i><i></i></div></div></div>
+      <div class="hsheet hs2"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 01 · Mapa 03</span><h4>A amígdala que não desliga</h4><p class="hsub">O detector de fumaça do cérebro</p><div class="mini"><div class="mrow"><div class="mbox pp"><b>Alarme</b>Perigo percebido</div><div class="mbox pb"><b>Corpo</b>Coração acelerado</div></div><div class="lines"><i></i><i></i><i></i></div></div></div>
+      <div class="hsheet hs3"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 05 · Mapa 64</span><h4>O que atravessa gerações</h4><p class="hsub">Silêncio e repetição familiar</p><div class="mini"><div class="mrow"><div class="mbox pg"><b>Avós</b>O que aconteceu</div><div class="mbox pc"><b>Pais</b>O que calou</div></div><div class="mrow"><div class="mbox pb"><b>Você</b>O que chegou até aqui</div></div></div></div>
+      <div class="hsheet hs4"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 02 · Mapa 24</span><h4>O rosto que acalma</h4><p class="hsub">Sinais sociais de segurança</p><div class="mini"><div class="mrow"><div class="mbox pc"><b>Rosto vivo</b>Expressão e olhar</div><div class="mbox pg"><b>Voz</b>Melodia que regula</div></div><div class="lines"><i></i><i></i><i></i></div></div></div>
+      <div class="hsheet hs5"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 08 · Mapa 100</span><h4>Pequenas práticas da semana</h4><p class="hsub">Folha de atividade entre sessões</p><div class="mini"><div class="checks"><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i><i class="done"></i><i></i><i></i></div><div class="lines"><i></i><i></i></div></div></div>
+      <div class="hsheet hs6"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><span class="htag">Módulo 06 · Mapa 68</span><h4>Anatomia de um gatilho</h4><p class="hsub">Do estímulo à reação</p><div class="mini"><div class="bands"><i style="background:#e0703a">1 · Estímulo</i><i style="background:#d9a441">2 · Alarme</i><i style="background:#0e7fa8">3 · Reação</i></div></div></div>
+      <div class="book2">
+        <div class="bt">Trauma<br>Explicado</div>
+        <div class="bs">100 mapas visuais sobre trauma<br>e o sistema nervoso</div>
+        <div class="frame"><svg class="sprig tl"><use href="#sprig"/></svg><svg class="sprig tr"><use href="#sprig"/></svg><svg class="sprig bl"><use href="#sprig"/></svg><svg class="sprig br"><use href="#sprig"/></svg><span class="st" style="left:12%;top:9%">✦</span><span class="st" style="right:14%;top:16%">✦</span><span class="st" style="left:18%;top:34%">✦</span><span class="st" style="right:11%;top:42%">✦</span>
+          <svg class="fig" viewBox="0 0 60 120" aria-hidden="true"><circle cx="30" cy="13" r="9" fill="#0a2239"/><path d="M30 23c-8 0-12 6-12 15l3.4 24L16 112h8.4L30 76l5.6 36H44l-5.4-50L42 38c0-9-4-15-12-15z" fill="#0a2239"/><path d="M18.6 40 9 62M41.4 40 51 62" stroke="#0a2239" stroke-width="6.5" stroke-linecap="round"/><circle cx="30" cy="42" r="7.5" fill="#e0532f" opacity=".9"/><circle cx="30" cy="42" r="3.6" fill="#f3c94f"/></svg>
         </div>
       </div>
+    </div>
       <p class="from">De <s>R$ 97</s> por apenas</p>
       <div class="price"><small>R$</small> 27</div>
       <span class="off">72% OFF · pagamento único</span>
