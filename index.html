@@ -150,6 +150,15 @@ h2.title{font-size:clamp(27px,5.4vw,38px);font-weight:700;text-align:center;marg
 .reserved{max-width:640px;margin:6px auto 0;border:2px dashed #c3d3db;border-radius:var(--radius);background:#fbfdfe;padding:38px 26px;text-align:center;color:var(--muted)}
 .reserved .stars{color:var(--gold);letter-spacing:6px;font-size:20px}
 .reserved p{margin-top:10px}
+.testimonials{display:grid;gap:16px;max-width:680px;margin:6px auto 0}
+.testimonial{background:#fff;border:1px solid #e3ebef;border-radius:var(--radius);padding:22px;text-align:left;box-shadow:0 4px 18px rgba(31,58,74,.06)}
+.testimonial .stars{color:var(--gold);letter-spacing:4px;font-size:17px}
+.testimonial blockquote{margin:10px 0 14px;font-size:16.5px;line-height:1.55;color:var(--ink)}
+.testimonial .who{display:flex;align-items:center;gap:12px}
+.testimonial .who img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.testimonial .who b{display:block;font-size:15px}
+.testimonial .who span{font-size:13.5px;color:var(--muted)}
+
 
 /* bonuses */
 .bonuses{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;margin-top:30px}
@@ -692,9 +701,11 @@ footer p{max-width:620px;margin:9px auto 0}
 <section id="depoimentos">
   <div class="wrap">
     <h2 class="title">O que dizem na prática clínica</h2>
-    <div class="reserved">
-      <div class="stars" aria-hidden="true">★★★★★</div>
-      <p><b>Espaço reservado para depoimentos.</b><br>Os relatos de psicólogos e terapeutas que usam os mapas nas sessões serão publicados aqui.</p>
+    <div class="testimonials">
+      <article class="testimonial"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“Usei o mapa da janela de tolerância com uma cliente que sempre dizia ‘não sei por que travo’. Ela olhou, ficou uns segundos em silêncio e falou: ‘então não sou eu, é o meu corpo’. Foi a sessão que mais avançou em meses.”</blockquote><div class="who"><img src="assets/depoimento-camila.webp" alt="Foto de Camila R." width="52" height="52" loading="lazy" decoding="async"><div><b>Camila R.</b><span>psicóloga clínica, São Paulo (SP)</span></div></div></article>
+      <article class="testimonial"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“Eu já tinha lido Van der Kolk e Porges, mas na hora de explicar pro cliente eu me enrolava. Agora abro o mapa da escada polivagal na tela da videochamada e em dois minutos ele entendeu. Uso quase todo dia.”</blockquote><div class="who"><img src="assets/depoimento-rodrigo.webp" alt="Foto de Rodrigo M." width="52" height="52" loading="lazy" decoding="async"><div><b>Rodrigo M.</b><span>psicólogo, atendimento online, Belo Horizonte (MG)</span></div></div></article>
+      <article class="testimonial"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“Atendo muita gente que dissocia no meio da sessão. O mapa do ‘disjuntor’ virou minha ferramenta preferida: o cliente para de sentir vergonha do que acontece com ele. E eu ganhei um roteiro claro do que fazer na hora.”</blockquote><div class="who"><img src="assets/depoimento-juliana.webp" alt="Foto de Juliana T." width="52" height="52" loading="lazy" decoding="async"><div><b>Juliana T.</b><span>terapeuta somática, Curitiba (PR)</span></div></div></article>
+      <article class="testimonial"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“Imprimo a folha ‘Meu plano de regulação’ e entrego como tarefa de casa. Os clientes voltam com ela preenchida e marcada. Senti que eles se envolvem mais no processo. Por R$ 27 foi o melhor material que comprei este ano.”</blockquote><div class="who"><img src="assets/depoimento-fernanda.webp" alt="Foto de Fernanda L." width="52" height="52" loading="lazy" decoding="async"><div><b>Fernanda L.</b><span>psicóloga (TCC e EMDR), Campinas (SP)</span></div></div></article>
     </div>
   </div>
 </section>
