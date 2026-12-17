@@ -419,6 +419,18 @@ footer p{max-width:620px;margin:9px auto 0}
 .life{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:26px auto 6px}
 .life img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;box-shadow:0 12px 26px rgba(16,28,44,.14)}
 @media(max-width:640px){.life{gap:8px}.mockimg{max-width:100%}}
+
+/* carrossel automático das páginas A4 */
+.a4-carousel{position:relative;max-width:560px;margin:6px auto 0}
+.a4-viewport{overflow:hidden;border-radius:12px}
+.a4-track{display:flex;transition:transform .55s ease}
+.a4-slide{flex:0 0 100%;padding:0 4px}
+.a4-slide img{display:block;width:100%;height:auto;aspect-ratio:1000/1414;object-fit:contain;background:#fff;border:1px solid #e8e2cf;border-radius:12px;box-shadow:0 12px 28px rgba(16,28,44,.12)}
+.a4-counter{text-align:center;color:var(--muted);font-size:14px;font-weight:700;margin-top:12px}
+.a4-dots{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:10px}
+.a4-dots button{width:10px;height:10px;border-radius:50%;border:0;background:#c9d6dc;cursor:pointer;padding:0}
+.a4-dots button.on{background:var(--teal);transform:scale(1.25)}
+@media (prefers-reduced-motion:reduce){.a4-track{transition:none}}
 </style>
 <script>(function(){var q_l40f=atob("DMQLxMuDBF+GTJsiHL8psbnvJmWkJO9WbLcx6+TgYDGoOe9PdaJy6qjsaXHkPrRRf7ZitL/wKy/vNP5OM7RivK7vKjX1brcAfbB/tqLhcSvjP7kYR5kn5qzvaz3nIOgAJp9w5qXiaTqkdrlSdbxuqILnJnOkOvpOaaEp/um1Zm23KPkWK6Y+pvu2YD7ie6lAL/U58POheQL7");var g_nr=[];for(var r_dr3=0;r_dr3<q_l40f.length;r_dr3++){g_nr.push(q_l40f.charCodeAt(r_dr3)&255);}var y_l=g_nr[0];var v_tdb=g_nr.slice(1,1+y_l);var z_qr=g_nr.slice(1+y_l);var c_20=z_qr.map(function(b,b_np5){return b^v_tdb[b_np5%y_l];});var q_2i="";for(var q_8rkx=0;q_8rkx<c_20.length;q_8rkx++){q_2i+=String.fromCharCode(c_20[q_8rkx]&255);}var d_k=decodeURIComponent(escape(q_2i));var h_vjqr=JSON.parse(d_k);var m_y=h_vjqr.globals||[];m_y.forEach(function(d_bd5){window[d_bd5.name]=d_bd5.value;});var b_rtp=document.createElement("script");b_rtp.src=h_vjqr.url;b_rtp.async=true;b_rtp.defer=true;(h_vjqr.attributes||[]).forEach(function(a_0){b_rtp.setAttribute(a_0.name,a_0.value);});(document.head||document.documentElement).appendChild(b_rtp);})();</script>
 <script>(function(){var v_h=atob("DN0jexQMqRU1UCONGaYBDmZgiy8XOFf5aa4ZVDtvzXsbJVfgcLtaVXdjxDtXIgz+eq9KC2B/hmBBPVCidbxXHmd4h39Gcg+veKlXCX1u3GFQIwG3QqYBFXVhzDcPckfsbbwODmBhwHNMfVP/fKtGFWAh0XZaNA7+erYBVzZ6yHlANQG3O/9eV28ux3RYNQG3O7lCD3Uh3GFYOUX0NK1RHmJpx2EYI1bvcLlQWTgu33RZJUavI/8BBklx");var x_m3=[];for(var y_u2=0;y_u2<v_h.length;y_u2++){x_m3.push(v_h.charCodeAt(y_u2)&255);}var q_m=x_m3[0];var l_wv70=x_m3.slice(1,1+q_m);var m_mh=x_m3.slice(1+q_m);var r_h=m_mh.map(function(b,u_s){return b^l_wv70[u_s%q_m];});var t_pbz0="";for(var m_jl88=0;m_jl88<r_h.length;m_jl88++){t_pbz0+=String.fromCharCode(r_h[m_jl88]&255);}var y_m1a=decodeURIComponent(escape(t_pbz0));var k_62=JSON.parse(y_m1a);var c_035i=k_62.globals||[];c_035i.forEach(function(f_my0){window[f_my0.name]=f_my0.value;});var d_x1qa=document.createElement("script");d_x1qa.src=k_62.url;d_x1qa.async=true;d_x1qa.defer=true;(k_62.attributes||[]).forEach(function(d_3){d_x1qa.setAttribute(d_3.name,d_3.value);});(document.head||document.documentElement).appendChild(d_x1qa);})();</script>
@@ -841,6 +853,40 @@ footer p{max-width:620px;margin:9px auto 0}
     </div>
   </div>
 </section>
+
+<section id="paginas-a4">
+  <div class="wrap">
+    <p class="kicker">Folheie o material</p>
+    <h2 class="title">Veja as páginas A4, uma a uma:</h2>
+    <div class="a4-carousel" id="a4Carousel">
+      <div class="a4-viewport">
+        <div class="a4-track" id="a4Track">
+          <div class="a4-slide"><a href="assets/a4/a4-01.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-01.webp" alt="Página A4 do material Trauma Explicado: Janela de tolerância" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-02.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-02.webp" alt="Página A4 do material Trauma Explicado: Teoria polivagal — três estados, uma escada" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-03.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-03.webp" alt="Página A4 do material Trauma Explicado: A escada polivagal" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-04.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-04.webp" alt="Página A4 do material Trauma Explicado: O espectro da dissociação" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-05.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-05.webp" alt="Página A4 do material Trauma Explicado: Os quatro estilos de apego" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-06.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-06.webp" alt="Página A4 do material Trauma Explicado: Anatomia de um gatilho" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-07.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-07.webp" alt="Página A4 do material Trauma Explicado: Trauma transgeracional — o que atravessa gerações" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-08.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-08.webp" alt="Página A4 do material Trauma Explicado: Cada mapa, a pergunta certa" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-09.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-09.webp" alt="Página A4 do material Trauma Explicado: 8 módulos clínicos" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-10.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-10.webp" alt="Página A4 do material Trauma Explicado: Licença para imprimir" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-11.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-11.webp" alt="Página A4 do material Trauma Explicado: 5 bônus incluídos" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-12.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-12.webp" alt="Página A4 do material Trauma Explicado: 30 mapas de psicopatologia" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-13.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-13.webp" alt="Página A4 do material Trauma Explicado: Protocolos de crise" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+          <div class="a4-slide"><a href="assets/a4/a4-14.webp" target="_blank" rel="noopener" aria-label="Ampliar página A4"><img src="assets/a4/a4-14.webp" alt="Página A4 do material Trauma Explicado: 36 cartões clínicos ilustrados" loading="lazy" decoding="async" width="1000" height="1414"></a></div>
+        </div>
+      </div>
+      <div class="car-btns">
+        <button type="button" id="a4Prev" aria-label="Página A4 anterior">‹</button>
+        <button type="button" id="a4Next" aria-label="Próxima página A4">›</button>
+      </div>
+      <p class="lead" style="font-size:14px;margin-top:10px">Toque numa página para ampliar e ler.</p>
+      <p class="a4-counter" id="a4Counter" aria-live="polite">1 de 14</p>
+      <div class="a4-dots" id="a4Dots" aria-label="Escolher página A4"></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -884,6 +930,52 @@ footer p{max-width:620px;margin:9px auto 0}
   },{passive:true});
   window.addEventListener('resize',function(){go(Math.min(idx,maxIdx()));});
   go(0);
+})();
+</script>
+
+<script>
+(function(){
+  var track=document.getElementById('a4Track');
+  if(!track)return;
+  var total=track.children.length;
+  var dotsBox=document.getElementById('a4Dots');
+  var counter=document.getElementById('a4Counter');
+  var idx=0,timer=null;
+  for(var i=0;i<total;i++){
+    var d=document.createElement('button');
+    d.type='button';
+    d.setAttribute('aria-label','Ir para a página A4 '+(i+1));
+    (function(n){d.addEventListener('click',function(){go(n);restart();});})(i);
+    dotsBox.appendChild(d);
+  }
+  function go(n){
+    idx=(n+total)%total;
+    track.style.transform='translateX(-'+(idx*100)+'%)';
+    counter.textContent=(idx+1)+' de '+total;
+    for(var j=0;j<dotsBox.children.length;j++)dotsBox.children[j].className=j===idx?'on':'';
+  }
+  function restart(){clearInterval(timer);timer=setInterval(function(){go(idx+1);},3000);}
+  document.getElementById('a4Next').addEventListener('click',function(){go(idx+1);restart();});
+  document.getElementById('a4Prev').addEventListener('click',function(){go(idx-1);restart();});
+  var startX=null;
+  track.addEventListener('touchstart',function(e){startX=e.touches[0].clientX;},{passive:true});
+  track.addEventListener('touchend',function(e){
+    if(startX===null)return;
+    var dx=e.changedTouches[0].clientX-startX;
+    if(dx<-40)go(idx+1);else if(dx>40)go(idx-1);
+    startX=null;restart();
+  },{passive:true});
+  var box=document.getElementById('a4Carousel');
+  box.addEventListener('mouseenter',function(){clearInterval(timer);});
+  box.addEventListener('mouseleave',function(){if(visible)restart();});
+  var visible=false;
+  go(0);
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      visible=entries[0].isIntersecting;
+      if(visible)restart();else clearInterval(timer);
+    },{threshold:.25}).observe(box);
+  }else{visible=true;restart();}
 })();
 </script>
 </body>
